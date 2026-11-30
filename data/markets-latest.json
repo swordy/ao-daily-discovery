@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "total_fetched": 123,
-  "total_scored": 80,
+  "total_fetched": 124,
+  "total_scored": 81,
   "filtered_count": 43,
   "priority_count": 19,
   "preferences": {
@@ -8806,6 +8806,112 @@
           "profils": 1
         },
         "deadline": 5.0,
+        "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-115698",
+      "id": "26_115698",
+      "contractfolderid": null,
+      "objet": "Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud",
+      "filename": "26-115698",
+      "famille": "FNS",
+      "code_departement": [
+        "66"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-11-30",
+      "datefindiffusion": "2026-12-10",
+      "datelimitereponse": "2026-12-10T12:00:00+00:00",
+      "nomacheteur": "RRT 66",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "347"
+      ],
+      "dc": [
+        "347"
+      ],
+      "descripteur_libelle": [
+        "Transport"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-115698\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"RRT 66\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-30\", \"DATE_LIMITE_REPONSE\": \"2026-12-10T12:00:00Z\", \"DATE_FIN_DIFFUSION\": \"2026-12-10\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"347\", \"LIBELLE\": \"Transport\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"66\", \"RESUME_OBJET\": \"Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"RRT 66\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"52772416500024\", \"ville\": \"Perpignan\", \"cp\": \"66000\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.e-marchespublics.com\", \"identifiantInterne\": \"2026-39\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"JULIAN Christelle\", \"adresseMailContact\": \"christelle.julian@rrt66.fr\", \"telContact\": \"+33 615487820\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"voir RC\", \"capaciteEcoFin\": \"voir RC\", \"capaciteTech\": \"voir RC\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-12-10T12:00:00Z\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}}, \"natureMarche\": {\"intitule\": \"Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"60130000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud\", \"lieuExecution\": \"Pyrénées Orientales\", \"dureeMois\": \"9\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"oui\": \"\"}}, \"lots\": {\"lot\": [{\"description\": \"Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud Lot 1 : ligne 511\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"60130000\"}}, \"lieuExecutionLivraison\": \"Pyrénées Orientales\"}, {\"description\": \"Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud Lot 2 : ligne 525\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"60130000\"}}, \"lieuExecutionLivraison\": \"Pyrénées Orientales\"}]}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115698",
+      "_source_categories": [
+        "CDS"
+      ],
+      "score": 2.5,
+      "category": "CDS",
+      "categories": [
+        "CDS"
+      ],
+      "category_color": "#D97706",
+      "budget": null,
+      "days_left": 10,
+      "match_pct": 27,
+      "match_detail": "Régie / AT",
+      "tier": "low",
+      "ao_type": "Assistance technique / Régie",
+      "ao_legitimacy": 4,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [
+        "Régie / AT"
+      ],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Exécution de services publics de transports réguliers pour la Régie Régionale des Transports Publics - Occitanie Sud",
+        "Acheteur : RRT 66",
+        "Type d'AO \"Assistance technique / Régie\" : forte légitimité Harington",
+        "Mode de delivery : Régie / AT",
+        "Zone géographique : Dept. 66",
+        "Date limite de réponse : 2026-12-10",
+        "Descripteurs BOAMP : Transport"
+      ],
+      "geo_label": "Dept. 66",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.4,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1,
+          "delivery": 3,
+          "profils": 1
+        },
+        "deadline": 4.5,
         "budget": 3.0,
         "geo": 2.0
       }
