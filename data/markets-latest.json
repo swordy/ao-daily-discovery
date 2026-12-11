@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "total_fetched": 101,
-  "total_scored": 70,
-  "filtered_count": 31,
+  "total_fetched": 103,
+  "total_scored": 71,
+  "filtered_count": 32,
   "priority_count": 15,
   "preferences": {
     "genere_le": "2026-10-27",
@@ -6122,6 +6122,118 @@
       }
     },
     {
+      "idweb": "26-120157",
+      "id": "26_120157",
+      "contractfolderid": null,
+      "objet": "Prestation d’expertise « développement web FullStack Angular/Python » sur le site CSTB de Champs-sur-Marne",
+      "filename": "26-120157",
+      "famille": "FNS",
+      "code_departement": [
+        "77"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-11",
+      "datefindiffusion": "2027-01-16",
+      "datelimitereponse": "2027-01-15T12:00:00+00:00",
+      "nomacheteur": "CSTB.",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "163"
+      ],
+      "dc": [
+        "163"
+      ],
+      "descripteur_libelle": [
+        "Informatique (prestations de services)"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-120157\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"CSTB.\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-11\", \"DATE_LIMITE_REPONSE\": \"2027-01-15T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-16\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"77\", \"RESUME_OBJET\": \"Prestation d’expertise « développement web FullStack Angular/Python » sur le site CSTB de Champs-sur-Marne\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"CSTB\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"77568822900027\", \"ville\": \"Marne-la-Vallée Cedex 2\", \"cp\": \"77421\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://www.marches-securises.fr\", \"identifiantInterne\": \"27R018\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"oui\": {\"mesuresConfurlConfidentialite\": \"https://www.marches-securises.fr/\"}}, \"nomContact\": \"Corine Bombardieri\", \"adresseMailContact\": \"corine.bombardieri@cstb.fr\", \"telContact\": \"+33 0164688288\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Cf RC-CCP.\", \"capaciteEcoFin\": \"Cf RC-CCP.\", \"capaciteTech\": \"Cf RC-CCP.\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-15T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Cf RC-CCP.\", \"criteresAttrib\": \"Cf RC-CCP.\"}, \"natureMarche\": {\"intitule\": \"Prestation d’expertise « développement web FullStack Angular/Python » sur le site CSTB de Champs-sur-Marne\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72262000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"L’objet du marché concerne des prestations d’expertise pour réaliser la maintenance du site web du CSTB GoRénove, en technologie Angular v16 et Python. \", \"lieuExecution\": \"Site du CSTB de Champs-Sur-Marne\", \"dureeMois\": \"24\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": \"\"}, \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120157",
+      "_source_categories": [
+        "IA",
+        "Digital"
+      ],
+      "score": 3.0,
+      "category": "Digital",
+      "categories": [
+        "Digital",
+        "IA"
+      ],
+      "category_color": "#1D4ED8",
+      "budget": null,
+      "days_left": 35,
+      "match_pct": 70,
+      "match_detail": "Python · Angular",
+      "tier": "high",
+      "ao_type": "Autre",
+      "ao_legitimacy": 1,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [
+        "python",
+        "angular"
+      ],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Prestation d’expertise « développement web FullStack Angular/Python » sur le site CSTB de Champs-sur-Marne",
+        "Acheteur : CSTB.",
+        "Type d'AO \"Autre\" : légitimité limitée",
+        "Stack technique : Python, Angular",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2027-01-15",
+        "Descripteurs BOAMP : Informatique (prestations de services)"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 3.5,
+        "stack_sub": {
+          "tech_stack": 3.5,
+          "products": 1,
+          "expertises": 1.5,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 3.0,
+        "geo": 5.0
+      }
+    },
+    {
       "idweb": "26-118856",
       "id": "26_118856",
       "contractfolderid": "641d72dc-6f66-4322-b7f8-bc1eb2d33491",
@@ -9532,14 +9644,12 @@
       "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Grand port fluvio maritime de l'axe Seine - Direction territoriale du Havre\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"89961480400024\", \"ville\": \"LE HAVRE\", \"cp\": \"76067\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1914259\", \"identifiantInterne\": \"26 TZIP 04\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Service des Achats et de la Commande Publique\", \"telContact\": \"+33 232746958\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Renvoi au règlement de la consultation\", \"capaciteEcoFin\": \"Renvoi au règlement de la consultation\", \"capaciteTech\": \"Renvoi au règlement de la consultation\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-22T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"L'accord-cadre à intervenir sera un accord-cadre mono-attributaire à bons de commande et à marchés subséquents suivant la définition donnée aux articles L.2125-1.1° et R.2162-1 à R.2162-6 du Code de la commande publique. Il est soumis aux dispositions des articles R.2162-7 à R.2162-14 du même Code.\\nL'accord-cadre est conclu pour une durée ferme de 18 mois à compter de sa date de notification\", \"criteresAttrib\": \"énoncé dans le Rc\"}, \"natureMarche\": {\"intitule\": \"Étude sur les perspectives de continuité et de développement de l'activité transmanche au Havre\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"79310000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Le GPFMAS souhaite examiner les conditions (notamment techniques, économiques, opérationnelles, environnementales, sociales…) de continuité de service pour une activité transmanche au Havre et s'interroge sur les différentes options (localisation du terminal, synergies potentielles…) envisageables à court, moyen et long termes\", \"lieuExecution\": \"FRD22 - Seine-Maritime, HAROPA PORT | Le Havre\", \"dureeMois\": \"18\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
       "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118941",
       "_source_categories": [
-        "IA",
         "Impact"
       ],
       "score": 2.0,
       "category": "Digital",
       "categories": [
         "Digital",
-        "IA",
         "Impact"
       ],
       "category_color": "#1D4ED8",
