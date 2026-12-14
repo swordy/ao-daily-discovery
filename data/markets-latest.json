@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "total_fetched": 107,
-  "total_scored": 72,
+  "total_fetched": 109,
+  "total_scored": 74,
   "filtered_count": 35,
   "priority_count": 15,
   "preferences": {
@@ -9917,6 +9917,113 @@
       }
     },
     {
+      "idweb": "26-120740",
+      "id": "26_120740",
+      "contractfolderid": null,
+      "objet": "Procédure de publicité et de mise en concurrence en vue de l'attribution d'un contrat de sous-concession de service public portant sur l'exploitation, l'entretien et la gestion de l'aire publique de c",
+      "filename": "26-120740",
+      "famille": "DSP",
+      "code_departement": [
+        "6"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Délégation de service public",
+      "dateparution": "2026-12-14",
+      "datefindiffusion": "2027-01-26",
+      "datelimitereponse": "2027-01-26T12:00:00+00:00",
+      "nomacheteur": "SAS VP GOLFE JUAN",
+      "titulaire": null,
+      "perimetre": "DSP",
+      "type_procedure": "DSP",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure NC",
+      "procedure_categorise": "DSP/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "274"
+      ],
+      "dc": [
+        "274"
+      ],
+      "descripteur_libelle": [
+        "Prestations de services"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1",
+        "2"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-120740\", \"TYPE_AVIS\": {\"FAMILLE\": {\"DSP\": \"\"}, \"PERIMETRE\": {\"DSP\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"SAS VP GOLFE JUAN \", \"TYPE_PROCEDURE\": {\"DSP\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-14\", \"DATE_LIMITE_REPONSE\": \"2027-01-26T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-26\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"274\", \"LIBELLE\": \"Prestations de services\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"06\", \"RESUME_OBJET\": \"Procédure de publicité et de mise en concurrence en vue de l'attribution d'un contrat de sous-concession de service public portant sur l'exploitation, l'entretien et la gestion de l'aire publique de c\"}}",
+      "donnees": "{\"DSP\": {\"organisme\": {\"PersonnePhysique\": {\"civilite\": \"M\", \"nom\": \"POLE DE LA COMMANDE PUBLIQUE\", \"pren\": \"POLE DE LA COMMANDE PUBLIQUE\"}, \"acheteurPublic\": \"VP GOLFE-JUAN\", \"adr\": {\"voie\": {\"nomvoie\": \"  SAINT PIERRE\"}, \"cp\": \"06220\", \"ville\": \"VALLAURIS\"}, \"coord\": {\"tel\": \"+33 493137423\", \"mel\": \"marches@cote-azur.cci.fr\", \"url\": \"https://demat.centraledesmarches.com\"}, \"urlProfilAcheteur\": \"https://demat.centraledesmarches.com/7086720\", \"activites\": {\"autre\": \"SAS VPGOLFE JUAN\"}, \"codeNUTS\": \"FR\"}, \"initial\": {\"communication\": {\"documentMarche\": {\"accesComplet\": \"\", \"urlDocument\": \"https://demat.centraledesmarches.com/7086720\"}, \"infosCompl\": {\"adresseInfosCompl\": {\"nomOfficiel\": \"VP GOLFE-JUAN\", \"adr\": {\"voie\": {\"nomvoie\": \"20 BOULEVARD CARABACEL\"}, \"cp\": \"06000\", \"ville\": \"NICE\"}, \"pointDeContact\": \"POLE DE LA COMMANDE PUBLIQUE POLE DE LA COMMANDE PUBLIQUE\", \"coord\": {\"tel\": \"+33 493137423\", \"mel\": \"marches@cote-azur.cci.fr\", \"url\": \"https://demat.centraledesmarches.com\"}, \"urlProfilAcheteur\": \"https://demat.centraledesmarches.com/7086720\"}}, \"participation\": {\"urlParticipation\": \"https://demat.centraledesmarches.com/7086720\"}}, \"descriptionMarche\": {\"titreMarche\": \"La présente procédure de publicité et de mise en concurrence conforme aux articles L.3120-1 et suivants, R.3121-5 et R. 3126-1 et suivants du Code de la commande publique a pour objet la passation d'un contrat de sous-concession de service public ayant pour finalité la gestion, l'entretien et l'exploitation, dès sa mise en service, de la nouvelle aire publique de carénage du Vieux-Port de Golfe-Juan. \\n\\n\", \"numeroReference\": \"2026/89/SC/01/095\", \"CPV\": {\"objetPrincipal\": {\"classPrincipale\": \"63721200\"}}, \"natureMarche\": {\"services\": \"\"}, \"divisibleLotNon\": \"\", \"lot\": {\"CPV\": {\"objetComplementaire\": {\"classPrincipale\": \"63721200\"}}, \"lieuCodeNUTS\": {\"codeNUTS\": \"FRL03\"}, \"lieuExecutionLivraison\": \"VIEUX PORT DE GOLFE JUAN  - 06220 VALLAURIS\", \"description\": \"La présente procédure de publicité et de mise en concurrence conforme aux articles L.3120-1 et suivants, R.3121-5 et R. 3126-1 et suivants du Code de la commande publique a pour objet la passation d'un contrat de sous-concession de service public aya\", \"criteres\": {\"critereDoc\": \"\"}, \"estimationValeur\": {\"@devise\": \"EUR\", \"valeur\": \"4500000\"}, \"dureeLot\": {\"dateACompterDu\": \"2027-05-02\", \"dateJusquau\": \"2048-12-31\"}, \"infosSup\": {\"fondsCommunautairesNon\": \"\"}}}, \"situation\": {\"situationPropre\": \"voir les documents de la consultation\", \"capaEcoFiDoc\": {\"oui\": \"\"}, \"capaTechDoc\": {\"oui\": \"\"}}, \"AMP\": {\"oui\": \"\"}, \"renseignementsAdm\": {\"receptionInteret\": \"2027-01-26T12:00:00\", \"langue\": {\"langEC\": \"fr\"}}, \"renseignementsCompl\": {\"instanceChargeeRecours\": {\"nomOfficiel\": \"Tribunal administratif de Nice\", \"adr\": {\"voie\": {\"nomvoie\": \"18, avenue des Fleurs\"}, \"cp\": \"06050\", \"ville\": \"NICE\"}, \"coord\": {\"tel\": \"+33 489978600\", \"mel\": \"Greffe.ta-nice@juradm.fr\", \"url\": \"http://nice.tribunal-administratif.fr\"}}, \"introductionRecoursRenseignements\": {\"nomOfficiel\": \"Tribunal administratif de Nice\", \"adr\": {\"voie\": {\"nomvoie\": \"18 avenue des Fleurs - CS 61039\"}, \"cp\": \"06050\", \"ville\": \"NICE\"}, \"coord\": {\"tel\": \"+33 489978600\", \"mel\": \"Greffe.ta-nice@juradm.fr\", \"url\": \"http://nice.tribunal-administratif.fr\"}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120740",
+      "_source_categories": [
+        "Digital"
+      ],
+      "score": 2.0,
+      "category": "Digital",
+      "categories": [
+        "Digital"
+      ],
+      "category_color": "#1D4ED8",
+      "budget": null,
+      "days_left": 43,
+      "match_pct": 31,
+      "match_detail": "Vue",
+      "tier": "low",
+      "ao_type": "Autre",
+      "ao_legitimacy": 1,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [
+        "vue"
+      ],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Procédure de publicité et de mise en concurrence en vue de l'attribution d'un contrat de sous-concession de service public portant sur l'exploitation,",
+        "Acheteur : SAS VP GOLFE JUAN",
+        "Type d'AO \"Autre\" : légitimité limitée",
+        "Stack technique : Vue",
+        "Zone géographique : Dept. 6",
+        "Date limite de réponse : 2027-01-26",
+        "Descripteurs BOAMP : Prestations de services"
+      ],
+      "geo_label": "Dept. 6",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.6,
+        "stack_sub": {
+          "tech_stack": 3,
+          "products": 1,
+          "expertises": 1,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
       "idweb": "26-118373",
       "id": "26_118373",
       "contractfolderid": null,
@@ -10018,6 +10125,119 @@
           "tech_stack": 1,
           "products": 1,
           "expertises": 3,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-120379",
+      "id": "26_120379",
+      "contractfolderid": null,
+      "objet": "Prestations d'expertise scientifique, de diagnostic patrimonial et d'assistance à la conception muséographique et numérique pour la préfiguration d'un centre d'interprétation et de valorisation du pat",
+      "filename": "26-120379",
+      "famille": "MAPA",
+      "code_departement": [
+        "33"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés <90 k€ (MAPA)",
+      "dateparution": "2026-12-14",
+      "datefindiffusion": "2027-01-15",
+      "datelimitereponse": "2027-01-15T12:00:00+00:00",
+      "nomacheteur": "Ville de Bordeaux",
+      "titulaire": null,
+      "perimetre": "MAPA",
+      "type_procedure": "PROCEDURE_ADAPTE",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Adaptée",
+      "procedure_categorise": "PROCEDURE_ADAPTE/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "274"
+      ],
+      "dc": [
+        "274"
+      ],
+      "descripteur_libelle": [
+        "Prestations de services"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-120379\", \"TYPE_AVIS\": {\"FAMILLE\": {\"MAPA\": \"\"}, \"PERIMETRE\": {\"MAPA\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ville de Bordeaux\", \"TYPE_PROCEDURE\": {\"PROCEDURE_ADAPTE\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-14\", \"DATE_LIMITE_REPONSE\": \"2027-01-15T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-15\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"274\", \"LIBELLE\": \"Prestations de services\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"33\", \"RESUME_OBJET\": \"Prestations d'expertise scientifique, de diagnostic patrimonial et d'assistance à la conception muséographique et numérique pour la préfiguration d'un centre d'interprétation et de valorisation du pat\"}}",
+      "donnees": "{\"MAPA\": {\"organisme\": {\"correspondantPRM\": {\"nom\": \"CAZENAVE\", \"pren\": \"Thomas\", \"fonc\": \"Maire\"}, \"acheteurPublic\": \"Ville de Bordeaux\", \"adr\": {\"voie\": {\"nomvoie\": \"Place Pey Berland\"}, \"cp\": \"33045\", \"ville\": \"BORDEAUX\"}, \"coord\": {\"tel\": \"0556102030\", \"mel\": \"dacp@bordeaux-metropole.fr\", \"url\": \"https://www.bordeaux.fr/\"}, \"urlProfilAcheteur\": \"https://marchespublics.bordeaux-metropole.fr/\", \"classificationOrganisme\": \"4\"}, \"initial\": {\"natureMarche\": {\"services\": \"\"}, \"description\": {\"objet\": \"Prestations d'expertise scientifique, de diagnostic patrimonial et d'assistance à la conception muséographique et numérique pour la préfiguration d'un centre d'interprétation et de valorisation du patrimoine historique de Lima\", \"lieuExecutionLivraison\": {\"voie\": {\"nomvoie\": \"FRI12 - Gironde\"}}}, \"caracteristiques\": {\"variantes\": {\"non\": \"\"}, \"principales\": \"Les prestations sont réglées par des prix forfaitaires.\\nPrestations intellectuelles d'appui au diagnostic scientifique et culturel du patrimoine historique de Lima et à l'élaboration de propositions muséographiques et de valorisation numérique, dans le cadre du projet de préfiguration d'un centre d'interprétation et de valorisation du patrimoine historique de Lima, financé par l'Agence française de développement (AFD) au titre du dispositif FICOL\"}, \"duree\": {\"dateACompterDu\": \"2027-02-01\", \"dateJusquau\": \"2030-02-01\"}, \"conditions\": {\"euro\": \"\", \"langue\": {\"langEC\": \"fr\"}}, \"justifications\": {\"justificationAutre\": \"Renvoi au règlement de la consultation\"}, \"criteres\": {\"critereCDC\": \"\"}, \"procedure\": {\"procedureAdaptee\": \"\"}, \"delais\": {\"receptionOffres\": \"2027-01-15T12:00:00\", \"validite\": {\"nbMois\": \"4\"}}, \"renseignements\": {\"idMarche\": \"2026-IB-0432\", \"rensgComplt\": \"Les dépôts de plis doivent être impérativement remis par voie dématérialisée.\\nPour retrouver cet avis intégral, accéder au DCE, poser des questions à l'acheteur, déposer un pli, allez sur https://marchespublics.bordeaux-metropole.fr/\\nCode NUTS : FRI12\\nMarché périodique : NON\\nCalendrier prévisionnel de publication des prochains avis :Les personnes morales sont tenues d'indiquer les noms et qualifications professionnelles des membres du personnel chargés de la prestation : NON\\nMarchés réservés : NON\\nInstance chargée des procédures de recours : Tribunal administratif de Bordeaux, 9 Rue Tastet, CS 21490\\n33063 Bordeaux\\nTél : 0556993800 Fax : 0556243903Mel : greffe.ta-bordeaux@juradm.fr\\nWeb : http://bordeaux.tribunal-administratif.fr\\nOrgane chargé des procédures de médiation : CCIRA de Bordeaux, DREETS Nouvelle-Aquitaine, Cité administrative, 2 rue Jules Ferry\\n33090 Bordeaux\\nTél : 0554689956Mel : dreets-na.polec@dreets.gouv.fr\\nService auprès duquel des renseignements peuvent être obtenus concernant l'introduction des recours : Tribunal administratif de Bordeaux, 9 Rue Tastet, CS 21490\\n33063 Bordeaux\\nTél : 0556993800 Fax : 0556243903Mel : greffe.ta-bordeaux@juradm.fr\"}, \"marcheUnique\": \"\", \"infosSup\": \"\\n       \"}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120379",
+      "_source_categories": [
+        "CDS"
+      ],
+      "score": 1.5,
+      "category": "IA",
+      "categories": [
+        "IA",
+        "CDS"
+      ],
+      "category_color": "#7C3AED",
+      "budget": null,
+      "days_left": 32,
+      "match_pct": 20,
+      "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
+      "tier": "low",
+      "ao_type": "Dev IA/ML/GenAI",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "Sephora — Agent IA multi-agents, compliance-first",
+          "sector": "Luxe & Retail",
+          "duration": "1+ an"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Prestations d'expertise scientifique, de diagnostic patrimonial et d'assistance à la conception muséographique et numérique pour la préfiguration d'un",
+        "Acheteur : Ville de Bordeaux",
+        "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
+        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
+        "Zone géographique : Dept. 33",
+        "Date limite de réponse : 2027-01-15",
+        "Descripteurs BOAMP : Prestations de services"
+      ],
+      "geo_label": "Dept. 33",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.0,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1,
           "delivery": 1,
           "profils": 1
         },
