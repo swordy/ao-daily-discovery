@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "total_fetched": 103,
-  "total_scored": 73,
-  "filtered_count": 30,
+  "total_fetched": 109,
+  "total_scored": 76,
+  "filtered_count": 33,
   "priority_count": 12,
   "preferences": {
     "genere_le": "2026-10-27",
@@ -3884,6 +3884,114 @@
       }
     },
     {
+      "idweb": "26-121178",
+      "id": "26_121178",
+      "contractfolderid": null,
+      "objet": "Prestation d'un SOC externalisé",
+      "filename": "26-121178",
+      "famille": "FNS",
+      "code_departement": [
+        "12"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-15",
+      "datefindiffusion": "2027-01-11",
+      "datelimitereponse": "2027-01-11T12:00:00+00:00",
+      "nomacheteur": "SMICA",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "163"
+      ],
+      "dc": [
+        "163"
+      ],
+      "descripteur_libelle": [
+        "Informatique (prestations de services)"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-121178\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"SMICA\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-15\", \"DATE_LIMITE_REPONSE\": \"2027-01-11T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-11\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"12\", \"RESUME_OBJET\": \"Prestation d'un SOC externalisé\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"SMICA\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"25120086100036\", \"ville\": \"RODEZ\", \"cp\": \"12000\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://marchespublics-smica.safetender.com/\", \"identifiantInterne\": \"2026-S02\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Rolland Emilien\", \"adresseMailContact\": \"E.rolland@smica.fr\", \"telContact\": \"0565678590\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Formulaire DC1 ou équivalent ; Formulaire DC2 ou équivalent.\", \"capaciteEcoFin\": \"Déclaration concernant le chiffre d'affaires global du candidat et le chiffre d'affaires du domaine d'activité faisant l'objet du marché public, portant au maximum sur les trois derniers exercices disponibles ; déclaration appropriée de banques ou preuve d'une assurance pour les risques professionnels ; déclaration d'une assurance cybersécurité.\", \"capaciteTech\": \"Déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pour chacune des trois dernières années ; présentation d'une liste des principales fournitures ou des principaux services effectués au cours des trois dernières années ; liste des prestations exécutées au cours des cinq dernières années, assortie d'attestations de bonne exécution.\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-11T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Syndicat mixte\"}, \"natureMarche\": {\"intitule\": \"Prestation d'un SOC externalisé\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72600000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"La consultation a pour objet : Prestation d'un SOC externalisé et d'accompagnement sur une crise cyber (Surveillance des incidents de cybersécurité et Réponse aux incidents).\", \"lieuExecution\": \"12000 Rodez\", \"dureeMois\": \"36\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121178",
+      "_source_categories": [
+        "Cyber"
+      ],
+      "score": 3.5,
+      "category": "Cyber",
+      "categories": [
+        "Cyber"
+      ],
+      "category_color": "#DC2626",
+      "budget": null,
+      "days_left": 27,
+      "match_pct": 70,
+      "match_detail": "IAM & Sécurité",
+      "tier": "high",
+      "ao_type": "Sécurité/Conformité",
+      "ao_legitimacy": 3,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [
+        "IAM & Sécurité"
+      ],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Prestation d'un SOC externalisé",
+        "Acheteur : SMICA",
+        "Type d'AO \"Sécurité/Conformité\" : légitimité correcte",
+        "Expertises matchées : IAM & Sécurité",
+        "Zone géographique : Dept. 12",
+        "Date limite de réponse : 2027-01-11",
+        "Descripteurs BOAMP : Informatique (prestations de services)"
+      ],
+      "geo_label": "Dept. 12",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 3.5,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 3,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 3.5,
+        "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
       "idweb": "26-116318",
       "id": "26_116318",
       "contractfolderid": null,
@@ -4980,6 +5088,125 @@
       "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-108581\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"OPCO SANTE\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-08\", \"DATE_LIMITE_REPONSE\": \"2026-12-18T12:00:00+01:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-18\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": [\"13\", \"31\", \"33\", \"69\", \"75\", \"92\"], \"RESUME_OBJET\": \"Marché d’infogérance réseau, sécurité et surveillance cybersécurité (SOC)\"}}",
       "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"OPCO Santé\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"31 rue Anatole France\", \"cbc:CityName\": \"LEVALLOIS-PERRET\", \"cbc:PostalZone\": \"92300\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"85403311500015\"}, \"cac:Contact\": {\"cbc:Telephone\": \"01 49 68 10 10\", \"cbc:ElectronicMail\": \"achats@opco-sante.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal judiciaire de Nanterre\"}}, \"cac:PostalAddress\": {\"cbc:CityName\": \"Nanterre\", \"cbc:PostalZone\": \"92000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17780111500151\"}, \"cac:Contact\": {\"cbc:Telephone\": \"01 40 97 10 10\", \"cbc:ElectronicMail\": \"accueil.tj-nanterre@justice.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"f6c0d8ca-9ea2-4523-bc0f-43eafb3a991d\"}, \"cbc:ContractFolderID\": \"9ba2429f-7d28-4feb-9add-c2cfd2d88377\", \"cbc:IssueDate\": \"2026-11-06+01:00\", \"cbc:IssueTime\": \"18:18:48.448+01:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": \"FRA\", \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"pub-undert-cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"health\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}}}, \"cac:TenderingTerms\": {\"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": {\"@schemeName\": \"InternalID\", \"#text\": \"2026DOSI008\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Marché infogérance réseau, sécurité et surveillance cybersécurité (SOC)\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché a pour objet la fourniture de prestations d’infogérance, de maintien en condition opérationnelle et de sécurité des infrastructures réseau et des composants de sécurité.\\nIl comprend également la mise en place et l’exploitation d’un service de surveillance et de réponse aux incidents de cybersécurité de type SOC managé.\\nLes prestations couvrent notamment la supervision, l’administration, le support, le traitement des incidents et des demandes, la gestion des changements, le conseil, l’accompagnement des évolutions, ainsi que les prestations de transition et de réversibilité.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72315200\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"2026DOSI008\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"Prix 40% \\nValeur technique 55% \\nDémarche environnementale dans le cadre de la réalisation des prestations 5%. \\nLes critères détaillés sont disponibles dans les documents de marché.\"}}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"www.marches-publics.gouv.fr\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Précisions concernant le(s) délai(s) d'introduction des recours :\\n- Référé pré-contractuel : conformément aux articles 1441-1 et 1441-2 du code de procédure civile et aux articles 2 à 10 de l’ordonnance n°2009-515 du 7 mai 2009 relative aux procédures de recours applicables aux contrats de la Commande Publique, tout opérateur économique ayant intérêt à conclure le contrat peut introduire un référé pré-contractuel contre tout acte de la passation jusqu’à la date de signature du marché auprès de la juridiction judiciaire compétente ; - Référé contractuel : conformément aux articles 1441-1 à 1441-3 du code de procédure civile et aux articles 11 à 20 de l’ordonnance n°2009-515 du 7 mai 2009 relative aux procédures de recours applicables aux contrats de la Commande Publique, tout opérateur économique ayant intérêt à conclure le contrat peut introduire un référé contractuel en contestation de la validité du contrat, dans un délai de 31 jours à compter de la publication de l’avis d’attribution ou, à défaut d’un tel avis, dans un délai de 6 mois à compter de la conclusion du marché devant la juridiction judiciaire compétente.\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-12-18+01:00\", \"cbc:EndTime\": \"12:00:00+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"1\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Marché infogérance réseau, sécurité et surveillance cybersécurité (SOC)\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché a pour objet la fourniture de prestations d’infogérance, de maintien en condition opérationnelle et de sécurité des infrastructures réseau et des composants de sécurité.\\nIl comprend également la mise en place et l’exploitation d’un service de surveillance et de réponse aux incidents de cybersécurité de type SOC managé.\\nLes prestations couvrent notamment la supervision, l’administration, le support, le traitement des incidents et des demandes, la gestion des changements, le conseil, l’accompagnement des évolutions, ainsi que les prestations de transition et de réversibilité.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"3330000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72315200\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"4\"}}}}}}}",
       "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-108581",
+      "_source_categories": [
+        "Cyber"
+      ],
+      "score": 3.0,
+      "category": "Cyber",
+      "categories": [
+        "Cyber"
+      ],
+      "category_color": "#DC2626",
+      "budget": null,
+      "days_left": 3,
+      "match_pct": 30,
+      "match_detail": "IAM & Sécurité · REX McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
+      "tier": "low",
+      "ao_type": "Sécurité/Conformité",
+      "ao_legitimacy": 3,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
+          "sector": "Restauration (QSR)",
+          "duration": "7+ ans"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [
+        "IAM & Sécurité"
+      ],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Marché d’infogérance réseau, sécurité et surveillance cybersécurité (SOC)",
+        "Acheteur : OPCO SANTE",
+        "Type d'AO \"Sécurité/Conformité\" : légitimité correcte",
+        "Expertises matchées : IAM & Sécurité",
+        "REX sectoriel : McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA (Restauration (QSR), 7+ ans)",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2026-12-18"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.5,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 3,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 5.0,
+        "budget": 3.0,
+        "geo": 5.0
+      }
+    },
+    {
+      "idweb": "26-120361",
+      "id": "26_120361",
+      "contractfolderid": "9ba2429f-7d28-4feb-9add-c2cfd2d88377",
+      "objet": "Marché d’infogérance réseau, sécurité et surveillance cybersécurité (SOC)",
+      "filename": "26-120361",
+      "famille": "JOUE",
+      "code_departement": [
+        "13",
+        "31",
+        "33",
+        "69",
+        "75",
+        "92"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-12-15",
+      "datefindiffusion": "2027-01-15",
+      "datelimitereponse": "2026-12-18T11:00:00+00:00",
+      "nomacheteur": "OPCO SANTE",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "RECTIFICATIF",
+      "descripteur_code": [
+        "163"
+      ],
+      "dc": [
+        "163"
+      ],
+      "descripteur_libelle": [
+        "Informatique (prestations de services)"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": [
+        "26-108581"
+      ],
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-120361\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"RECTIFICATIF\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-108581\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"OPCO SANTE\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-15\", \"DATE_LIMITE_REPONSE\": \"2026-12-18T12:00:00+01:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-15\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": [\"13\", \"31\", \"33\", \"69\", \"75\", \"92\"], \"RESUME_OBJET\": \"Marché d’infogérance réseau, sécurité et surveillance cybersécurité (SOC)\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:Changes\": {\"efbc:ChangedNoticeIdentifier\": \"f6c0d8ca-9ea2-4523-bc0f-43eafb3a991d-01\", \"efac:Change\": {\"efbc:ChangeDescription\": {\"@languageID\": \"FRA\", \"#text\": \"La date limite de remise des offres, initialement fixée au vendredi 18 décembre 2026, est reportée au vendredi 15 janvier 2027.\"}, \"efac:ChangedSection\": {\"efbc:ChangedSectionIdentifier\": \"LOT-0001\"}}, \"efac:ChangeReason\": {\"cbc:ReasonCode\": {\"@listName\": \"change-corrig-justification\", \"#text\": \"cor-buy\"}, \"efbc:ReasonDescription\": {\"@languageID\": \"FRA\", \"#text\": \"La date limite de remise des offres, initialement fixée au vendredi 18 décembre 2026, est reportée au vendredi 15 janvier 2027.\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"OPCO Santé\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"31 rue Anatole France\", \"cbc:CityName\": \"LEVALLOIS-PERRET\", \"cbc:PostalZone\": \"92300\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"85403311500015\"}, \"cac:Contact\": {\"cbc:Telephone\": \"01 49 68 10 10\", \"cbc:ElectronicMail\": \"achats@opco-sante.fr\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal judiciaire de Nanterre\"}}, \"cac:PostalAddress\": {\"cbc:CityName\": \"Nanterre\", \"cbc:PostalZone\": \"92000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17780111500151\"}, \"cac:Contact\": {\"cbc:Telephone\": \"01 40 97 10 10\", \"cbc:ElectronicMail\": \"accueil.tj-nanterre@justice.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"bf005a10-e4f1-4fd1-837b-50d828b69d35\"}, \"cbc:ContractFolderID\": \"9ba2429f-7d28-4feb-9add-c2cfd2d88377\", \"cbc:IssueDate\": \"2026-12-14+01:00\", \"cbc:IssueTime\": \"09:20:35.036+01:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": \"FRA\", \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"pub-undert-cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"health\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}}}, \"cac:TenderingTerms\": {\"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": {\"@schemeName\": \"InternalID\", \"#text\": \"2026DOSI008\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Marché infogérance réseau, sécurité et surveillance cybersécurité (SOC)\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché a pour objet la fourniture de prestations d’infogérance, de maintien en condition opérationnelle et de sécurité des infrastructures réseau et des composants de sécurité.\\nIl comprend également la mise en place et l’exploitation d’un service de surveillance et de réponse aux incidents de cybersécurité de type SOC managé.\\nLes prestations couvrent notamment la supervision, l’administration, le support, le traitement des incidents et des demandes, la gestion des changements, le conseil, l’accompagnement des évolutions, ainsi que les prestations de transition et de réversibilité.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72315200\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"2026DOSI008\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"www.marches-publics.gouv.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"Prix 40% \\nValeur technique 55% \\nDémarche environnementale dans le cadre de la réalisation des prestations 5%. \\nLes critères détaillés sont disponibles dans les documents de marché.\"}}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"www.marches-publics.gouv.fr\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Précisions concernant le(s) délai(s) d'introduction des recours :\\n- Référé pré-contractuel : conformément aux articles 1441-1 et 1441-2 du code de procédure civile et aux articles 2 à 10 de l’ordonnance n°2009-515 du 7 mai 2009 relative aux procédures de recours applicables aux contrats de la Commande Publique, tout opérateur économique ayant intérêt à conclure le contrat peut introduire un référé pré-contractuel contre tout acte de la passation jusqu’à la date de signature du marché auprès de la juridiction judiciaire compétente ; - Référé contractuel : conformément aux articles 1441-1 à 1441-3 du code de procédure civile et aux articles 11 à 20 de l’ordonnance n°2009-515 du 7 mai 2009 relative aux procédures de recours applicables aux contrats de la Commande Publique, tout opérateur économique ayant intérêt à conclure le contrat peut introduire un référé contractuel en contestation de la validité du contrat, dans un délai de 31 jours à compter de la publication de l’avis d’attribution ou, à défaut d’un tel avis, dans un délai de 6 mois à compter de la conclusion du marché devant la juridiction judiciaire compétente.\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-12-18+01:00\", \"cbc:EndTime\": \"12:00:00+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"1\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Marché infogérance réseau, sécurité et surveillance cybersécurité (SOC)\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le marché a pour objet la fourniture de prestations d’infogérance, de maintien en condition opérationnelle et de sécurité des infrastructures réseau et des composants de sécurité.\\nIl comprend également la mise en place et l’exploitation d’un service de surveillance et de réponse aux incidents de cybersécurité de type SOC managé.\\nLes prestations couvrent notamment la supervision, l’administration, le support, le traitement des incidents et des demandes, la gestion des changements, le conseil, l’accompagnement des évolutions, ainsi que les prestations de transition et de réversibilité.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"3330000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72315200\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR105\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"4\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-120361",
       "_source_categories": [
         "Cyber"
       ],
@@ -9044,6 +9271,110 @@
       }
     },
     {
+      "idweb": "26-121174",
+      "id": "26_121174",
+      "contractfolderid": null,
+      "objet": "Prestations de formation co-développement",
+      "filename": "26-121174",
+      "famille": "FNS",
+      "code_departement": [
+        "75"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-15",
+      "datefindiffusion": "2027-02-03",
+      "datelimitereponse": "2027-01-20T12:00:00+00:00",
+      "nomacheteur": "ENSAM",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "410"
+      ],
+      "dc": [
+        "410"
+      ],
+      "descripteur_libelle": [
+        "Formation"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-121174\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"ENSAM\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-15\", \"DATE_LIMITE_REPONSE\": \"2027-01-20T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-02-03\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"410\", \"LIBELLE\": \"Formation\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"75\", \"RESUME_OBJET\": \"Prestations de formation co-développement\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"ENSAM\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"19753472000010\", \"ville\": \"PARIS 13\", \"cp\": \"75013\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3118841?orgAcronyme=f2h\", \"identifiantInterne\": \"DG26_66\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"oui\": {\"mesuresConfurlConfidentialite\": \"https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3118841&orgAcronyme=f2h\"}}, \"nomContact\": \"DJEAPRAGACHE\", \"adresseMailContact\": \"sandya.djeapragache@ensam.eu\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Liste des références sur les 3 dernières années\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-20T12:00:00\", \"presOffres\": {\"exigee\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"categorieAcheteur\": \"sans objet \"}, \"natureMarche\": {\"intitule\": \"Prestations de formation co-développement\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"80511000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Prestations de formation co-développement\", \"lieuExecution\": \"Paris\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurBasse\": \"100000\", \"valeurHaute\": \"200000\"}}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"oui\": {\"reservationMarche\": {\"entrepriseAdaptee\": \"\"}}}, \"lotsMarche\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121174",
+      "_source_categories": [
+        "IA"
+      ],
+      "score": 2.0,
+      "category": "Digital",
+      "categories": [
+        "Digital",
+        "IA"
+      ],
+      "category_color": "#1D4ED8",
+      "budget": null,
+      "days_left": 36,
+      "match_pct": 20,
+      "match_detail": "Pertinence faible",
+      "tier": "low",
+      "ao_type": "Autre",
+      "ao_legitimacy": 1,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Prestations de formation co-développement",
+        "Acheteur : ENSAM",
+        "Type d'AO \"Autre\" : légitimité limitée",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2027-01-20",
+        "Descripteurs BOAMP : Formation"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.0,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 3.0,
+        "geo": 5.0
+      }
+    },
+    {
       "idweb": "26-119239",
       "id": "26_119239",
       "contractfolderid": null,
@@ -9220,14 +9551,12 @@
       "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Grand port fluvio maritime de l'axe Seine - Direction territoriale du Havre\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"89961480400024\", \"ville\": \"LE HAVRE\", \"cp\": \"76067\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1914259\", \"identifiantInterne\": \"26 TZIP 04\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Service des Achats et de la Commande Publique\", \"telContact\": \"+33 232746958\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Renvoi au règlement de la consultation\", \"capaciteEcoFin\": \"Renvoi au règlement de la consultation\", \"capaciteTech\": \"Renvoi au règlement de la consultation\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-22T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"L'accord-cadre à intervenir sera un accord-cadre mono-attributaire à bons de commande et à marchés subséquents suivant la définition donnée aux articles L.2125-1.1° et R.2162-1 à R.2162-6 du Code de la commande publique. Il est soumis aux dispositions des articles R.2162-7 à R.2162-14 du même Code.\\nL'accord-cadre est conclu pour une durée ferme de 18 mois à compter de sa date de notification\", \"criteresAttrib\": \"énoncé dans le Rc\"}, \"natureMarche\": {\"intitule\": \"Étude sur les perspectives de continuité et de développement de l'activité transmanche au Havre\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"79310000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Le GPFMAS souhaite examiner les conditions (notamment techniques, économiques, opérationnelles, environnementales, sociales…) de continuité de service pour une activité transmanche au Havre et s'interroge sur les différentes options (localisation du terminal, synergies potentielles…) envisageables à court, moyen et long termes\", \"lieuExecution\": \"FRD22 - Seine-Maritime, HAROPA PORT | Le Havre\", \"dureeMois\": \"18\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
       "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118941",
       "_source_categories": [
-        "IA",
         "Impact"
       ],
       "score": 2.0,
       "category": "Digital",
       "categories": [
         "Digital",
-        "IA",
         "Impact"
       ],
       "category_color": "#1D4ED8",
