@@ -1,238 +1,15 @@
 {
-  "date": "2026-12-17",
-  "total_fetched": 109,
-  "total_scored": 74,
-  "filtered_count": 35,
-  "priority_count": 11,
+  "date": "2026-12-18",
+  "total_fetched": 111,
+  "total_scored": 78,
+  "filtered_count": 33,
+  "priority_count": 10,
   "preferences": {
     "genere_le": "2026-10-27",
     "traits": 0,
     "ajustes": 0
   },
   "markets": [
-    {
-      "idweb": "26-110905",
-      "id": "26_110905",
-      "contractfolderid": "162f0091-f2b2-4667-b397-419acb93f78b",
-      "objet": "Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés",
-      "filename": "26-110905",
-      "famille": "JOUE",
-      "code_departement": [
-        "94",
-        "31"
-      ],
-      "code_departement_prestation": null,
-      "famille_libelle": "Marchés européens",
-      "dateparution": "2026-11-17",
-      "datefindiffusion": "2026-12-17",
-      "datelimitereponse": "2026-12-17T12:00:00+00:00",
-      "nomacheteur": "Meteo-France",
-      "titulaire": null,
-      "perimetre": "DIRECTIVE-24",
-      "type_procedure": "OUVERT",
-      "soustype_procedure": null,
-      "procedure_libelle": "Procédure Ouverte",
-      "procedure_categorise": "OUVERT/",
-      "nature": "APPEL_OFFRE",
-      "sousnature": "STANDARD",
-      "nature_libelle": "Avis de marché",
-      "sousnature_libelle": null,
-      "nature_categorise": "appeloffre/standard",
-      "nature_categorise_libelle": "Avis de marché/",
-      "criteres": [
-        "sociaux",
-        "environnementaux"
-      ],
-      "marche_public_simplifie": null,
-      "marche_public_simplifie_label": null,
-      "etat": "INITIAL",
-      "descripteur_code": [
-        "163"
-      ],
-      "dc": [
-        "163"
-      ],
-      "descripteur_libelle": [
-        "Informatique (prestations de services)"
-      ],
-      "type_marche": [
-        "SERVICES"
-      ],
-      "type_marche_facette": [
-        "Services"
-      ],
-      "type_avis": [
-        "5",
-        "1"
-      ],
-      "annonce_lie": null,
-      "annonces_anterieures": null,
-      "source_schema": "3.2.5",
-      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-110905\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Meteo-France\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-17\", \"DATE_LIMITE_REPONSE\": \"2026-12-17T12:00:00.000+01:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-17\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": [\"94\", \"31\"], \"RESUME_OBJET\": \"Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés\"}}",
-      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efbc:AwardingCPBIndicator\": \"false\", \"efac:Company\": {\"cbc:WebsiteURI\": \"https://meteofrance.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Meteo-France\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"73 avenue de paris\", \"cbc:CityName\": \"Saint-Mandé\", \"cbc:PostalZone\": \"94160\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR107\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"18006003002117\"}, \"cac:Contact\": {\"cbc:Name\": \"Cédric LE HIRESS\", \"cbc:Telephone\": \"+33177947794\", \"cbc:ElectronicMail\": \"cedric.lehiress@meteo.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"https://melun.tribunal-administratif.fr/\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal Administratif de Melun\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"43 rue du General De Gaulle\", \"cbc:CityName\": \"Melun\", \"cbc:PostalZone\": \"77000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR102\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17770704900017\"}, \"cac:Contact\": {\"cbc:Name\": \"Tribunal Administratif de Melun\", \"cbc:Telephone\": \"+33160566630\", \"cbc:ElectronicMail\": \"greffe.ta-melun@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"4c34943d-fa24-400d-b8e0-f123f20105bc\"}, \"cbc:ContractFolderID\": \"162f0091-f2b2-4667-b397-419acb93f78b\", \"cbc:IssueDate\": \"2026-11-16+01:00\", \"cbc:IssueTime\": \"10:47:18.000+01:00\", \"cbc:VersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"01\"}, \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3085949&orgAcronyme=d4t\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"pub-undert-cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"env-pro\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"appel d'offres\"}, \"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"METEO-FRANCE2637F0278\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"180000\"}}}}}, \"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"180000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72413000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"48 mois\"}, \"cac:Address\": {\"cbc:StreetName\": \"73 avenue de Paris\", \"cbc:CityName\": \"Saint-Mandé\", \"cbc:PostalZone\": \"94160\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR107\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cbc:RecurringProcurementIndicator\": \"true\", \"cac:RequiredFinancialGuarantee\": {\"cbc:GuaranteeTypeCode\": {\"@listName\": \"tender-guarantee-required\", \"#text\": \"false\"}}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"METEO-FRANCE2637F0278\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3085949?orgAcronyme=d4t\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cbc:CompanyLegalFormCode\": {\"@listName\": \"required\", \"#text\": \"false\"}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"missing-info-submission\", \"#text\": \"late-none\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3085949&orgAcronyme=d4t\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"6\"}}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-12-17+01:00\", \"cbc:EndTime\": \"12:00:00.000+01:00\"}, \"cac:AdditionalInformationRequestPeriod\": {\"cbc:EndDate\": \"2026-12-07+01:00\", \"cbc:EndTime\": \"12:00:00.000+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"100\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-w-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"METEO-FRANCE2637F0278\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"180000\"}}}}}, \"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"180000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72413000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:StreetName\": \"73 avenue de paris\", \"cbc:CityName\": \"Saint-Mandé\", \"cbc:PostalZone\": \"94160\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR107\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:StartDate\": \"2027-03-22+01:00\", \"cbc:EndDate\": \"2031-03-21+01:00\"}}}}}}",
-      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-110905",
-      "_source_categories": [
-        "IA",
-        "CDS",
-        "CDC"
-      ],
-      "score": 4.5,
-      "category": "Digital",
-      "categories": [
-        "Digital",
-        "IA",
-        "CDS",
-        "CDC"
-      ],
-      "category_color": "#1D4ED8",
-      "budget": null,
-      "days_left": 0,
-      "match_pct": 90,
-      "match_detail": "TMA / Maintenance applicative · IAM & Sécurité",
-      "tier": "high",
-      "ao_type": "TMA / Maintenance applicative",
-      "ao_legitimacy": 5,
-      "matched_products": [],
-      "matched_rex": [],
-      "matched_tech": [],
-      "matched_expertises": [
-        "IAM & Sécurité"
-      ],
-      "matched_delivery": [
-        "TMA / Maintenance applicative"
-      ],
-      "matched_profils": [],
-      "relevance_summary": [
-        "Objet : Reprise et développement de la plateforme « Widget Factory », maintenance applicative, évolutions et hébergement associés",
-        "Acheteur : Meteo-France",
-        "Type d'AO \"TMA / Maintenance applicative\" : forte légitimité Harington",
-        "Mode de delivery : TMA / Maintenance applicative",
-        "Expertises matchées : IAM & Sécurité",
-        "Zone géographique : Île-de-France",
-        "Date limite de réponse : 2026-12-17"
-      ],
-      "geo_label": "Île-de-France",
-      "deep_analysis": {
-        "fit_summary": "Adéquation partielle — score élevé grâce aux synergies. Valider le positionnement.",
-        "ao_assessment": "Type d'AO \"TMA / Maintenance applicative\" — forte légitimité Harington, historique de succès sur ce segment",
-        "recommendation": "GO IMMÉDIAT — Forte adéquation + échéance proche. Mobiliser l'équipe AO.",
-        "stack_match_score": 4.5,
-        "dimensions": [
-          {
-            "key": "tech_stack",
-            "label": "Stack Technique",
-            "score": 1,
-            "score_label": "Non couvert",
-            "weight_pct": 30,
-            "contribution": 0.3,
-            "items": [],
-            "status": "gap"
-          },
-          {
-            "key": "products",
-            "label": "Accélérateurs & Offres",
-            "score": 1,
-            "score_label": "Non couvert",
-            "weight_pct": 15,
-            "contribution": 0.15,
-            "items": [],
-            "status": "gap"
-          },
-          {
-            "key": "expertises",
-            "label": "Expertises",
-            "score": 3,
-            "score_label": "Correct",
-            "weight_pct": 20,
-            "contribution": 0.6,
-            "items": [
-              "IAM & Sécurité"
-            ],
-            "status": "good"
-          },
-          {
-            "key": "delivery",
-            "label": "Modes de Delivery",
-            "score": 3,
-            "score_label": "Correct",
-            "weight_pct": 20,
-            "contribution": 0.6,
-            "items": [
-              "TMA / Maintenance applicative"
-            ],
-            "status": "good"
-          },
-          {
-            "key": "profils",
-            "label": "Profils Consultants",
-            "score": 1,
-            "score_label": "Non couvert",
-            "weight_pct": 15,
-            "contribution": 0.15,
-            "items": [],
-            "status": "gap"
-          }
-        ],
-        "context_dims": [
-          {
-            "label": "Échéance",
-            "score": 5.0,
-            "score_label": "Excellent",
-            "detail": "J-0",
-            "weight_pct": 20
-          },
-          {
-            "label": "Budget",
-            "score": 3.0,
-            "score_label": "Correct",
-            "detail": "Non communiqué",
-            "weight_pct": 20
-          },
-          {
-            "label": "Géographie",
-            "score": 5.0,
-            "score_label": "Excellent",
-            "detail": "Île-de-France",
-            "weight_pct": 10
-          }
-        ],
-        "strengths": [],
-        "gaps": [
-          {
-            "dimension": "Stack Technique",
-            "score": 1,
-            "recommendation": "Stack non explicitement mentionnée dans l'AO — vérifier le CCTP pour identifier les technos requises"
-          },
-          {
-            "dimension": "Accélérateurs & Offres",
-            "score": 1,
-            "recommendation": "Aucun accélérateur Harington directement applicable — positionner les outils internes comme avantage concurrentiel dans le mémoire technique"
-          },
-          {
-            "dimension": "Profils Consultants",
-            "score": 1,
-            "recommendation": "Profils requis non explicitement mentionnés — vérifier les compétences demandées dans le RC/CCTP"
-          }
-        ],
-        "synergies": [],
-        "confidence": "type d'AO à forte légitimité",
-        "rex": [],
-        "products_applicable": []
-      },
-      "breakdown": {
-        "stack_match": 4.5,
-        "stack_sub": {
-          "tech_stack": 1,
-          "products": 1,
-          "expertises": 3,
-          "delivery": 3,
-          "profils": 1
-        },
-        "deadline": 5.0,
-        "budget": 3.0,
-        "geo": 5.0
-      }
-    },
     {
       "idweb": "26-112970",
       "id": "26_112970",
@@ -308,7 +85,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 4,
+      "days_left": 3,
       "match_pct": 100,
       "match_detail": "Forfait · TMA / Maintenance applicative · Saas",
       "tier": "high",
@@ -402,7 +179,7 @@
             "label": "Échéance",
             "score": 5.0,
             "score_label": "Excellent",
-            "detail": "J-4",
+            "detail": "J-3",
             "weight_pct": 20
           },
           {
@@ -543,7 +320,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 5,
+      "days_left": 4,
       "match_pct": 90,
       "match_detail": "TMA / Maintenance applicative · E-commerce & Digital",
       "tier": "high",
@@ -635,7 +412,7 @@
             "label": "Échéance",
             "score": 5.0,
             "score_label": "Excellent",
-            "detail": "J-5",
+            "detail": "J-4",
             "weight_pct": 20
           },
           {
@@ -766,7 +543,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 5,
+      "days_left": 4,
       "match_pct": 90,
       "match_detail": "TMA / Maintenance applicative · E-commerce & Digital",
       "tier": "high",
@@ -858,7 +635,7 @@
             "label": "Échéance",
             "score": 5.0,
             "score_label": "Excellent",
-            "detail": "J-5",
+            "detail": "J-4",
             "weight_pct": 20
           },
           {
@@ -989,7 +766,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 22,
+      "days_left": 21,
       "match_pct": 100,
       "match_detail": "E-commerce & Digital · MOA / AMOA",
       "tier": "high",
@@ -1079,9 +856,9 @@
         "context_dims": [
           {
             "label": "Échéance",
-            "score": 3.5,
-            "score_label": "Bon",
-            "detail": "J-22",
+            "score": 4.0,
+            "score_label": "Fort",
+            "detail": "J-21",
             "weight_pct": 20
           },
           {
@@ -1133,7 +910,7 @@
           "delivery": 1,
           "profils": 3
         },
-        "deadline": 3.5,
+        "deadline": 4.0,
         "budget": 3.0,
         "geo": 5.0
       }
@@ -1213,7 +990,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 90,
       "match_detail": "Forfait · E-commerce & Digital · MigratorFlow",
       "tier": "high",
@@ -1312,7 +1089,7 @@
             "label": "Échéance",
             "score": 5.0,
             "score_label": "Excellent",
-            "detail": "J-1",
+            "detail": "J-0",
             "weight_pct": 20
           },
           {
@@ -1442,7 +1219,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 70,
       "match_detail": "E-commerce & Digital",
       "tier": "high",
@@ -1553,7 +1330,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 4,
+      "days_left": 3,
       "match_pct": 90,
       "match_detail": "Forfait · E-commerce & Digital · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "high",
@@ -1656,7 +1433,7 @@
             "label": "Échéance",
             "score": 5.0,
             "score_label": "Excellent",
-            "detail": "J-4",
+            "detail": "J-3",
             "weight_pct": 20
           },
           {
@@ -1799,7 +1576,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": 130000.0,
-      "days_left": 25,
+      "days_left": 24,
       "match_pct": 90,
       "match_detail": "TMA / Maintenance applicative · Drupal",
       "tier": "high",
@@ -1891,7 +1668,7 @@
             "label": "Échéance",
             "score": 3.5,
             "score_label": "Bon",
-            "detail": "J-25",
+            "detail": "J-24",
             "weight_pct": 20
           },
           {
@@ -2018,7 +1795,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 29,
+      "days_left": 28,
       "match_pct": 100,
       "match_detail": "Forfait · E-commerce & Digital · MigratorFlow · Chef de projet / PMO · REX Pandat Finance — OmniA Stack documentaire IA",
       "tier": "high",
@@ -2134,7 +1911,7 @@
             "label": "Échéance",
             "score": 3.5,
             "score_label": "Bon",
-            "detail": "J-29",
+            "detail": "J-28",
             "weight_pct": 20
           },
           {
@@ -2277,7 +2054,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 32,
+      "days_left": 31,
       "match_pct": 90,
       "match_detail": "TMA / Maintenance applicative · IAM & Sécurité · MigratorFlow",
       "tier": "high",
@@ -2376,7 +2153,7 @@
             "label": "Échéance",
             "score": 2.0,
             "score_label": "Faible",
-            "detail": "J-32",
+            "detail": "J-31",
             "weight_pct": 20
           },
           {
@@ -2429,112 +2206,6 @@
         "deadline": 2.0,
         "budget": 3.0,
         "geo": 5.0
-      }
-    },
-    {
-      "idweb": "26-113937",
-      "id": "26_113937",
-      "contractfolderid": null,
-      "objet": "Marché de service pour l'exécution de la mission de Maintenance Informatique - Fourniture de Logiciel",
-      "filename": "26-113937",
-      "famille": "MAPA",
-      "code_departement": [
-        "20A"
-      ],
-      "code_departement_prestation": null,
-      "famille_libelle": "Marchés <90 k€ (MAPA)",
-      "dateparution": "2026-11-24",
-      "datefindiffusion": "2027-01-30",
-      "datelimitereponse": "2026-12-17T12:00:00+00:00",
-      "nomacheteur": "Ametarra spl",
-      "titulaire": null,
-      "perimetre": "MAPA",
-      "type_procedure": "PROCEDURE_ADAPTE",
-      "soustype_procedure": null,
-      "procedure_libelle": "Procédure Adaptée",
-      "procedure_categorise": "PROCEDURE_ADAPTE/",
-      "nature": "APPEL_OFFRE",
-      "sousnature": null,
-      "nature_libelle": "Avis de marché",
-      "sousnature_libelle": null,
-      "nature_categorise": "appeloffre/standard",
-      "nature_categorise_libelle": "Avis de marché/",
-      "criteres": null,
-      "marche_public_simplifie": null,
-      "marche_public_simplifie_label": null,
-      "etat": "INITIAL",
-      "descripteur_code": [
-        "163"
-      ],
-      "dc": [
-        "163"
-      ],
-      "descripteur_libelle": [
-        "Informatique (prestations de services)"
-      ],
-      "type_marche": [
-        "SERVICES"
-      ],
-      "type_marche_facette": [
-        "Services"
-      ],
-      "type_avis": [
-        "5",
-        "1"
-      ],
-      "annonce_lie": null,
-      "annonces_anterieures": null,
-      "source_schema": "3.2.5",
-      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-113937\", \"TYPE_AVIS\": {\"FAMILLE\": {\"MAPA\": \"\"}, \"PERIMETRE\": {\"MAPA\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ametarra spl\", \"TYPE_PROCEDURE\": {\"PROCEDURE_ADAPTE\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-24\", \"DATE_LIMITE_REPONSE\": \"2026-12-17T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-30\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"20A\", \"RESUME_OBJET\": \"Marché de service pour l'exécution de la mission de Maintenance Informatique - Fourniture de Logiciel\"}}",
-      "donnees": "{\"MAPA\": {\"organisme\": {\"correspondantPRM\": {\"civilite\": \"M\", \"nom\": \"FOLACCI\", \"pren\": \"Jean-Joseph\", \"fonc\": \"Directeur Général\"}, \"acheteurPublic\": \"Ametarra spl\", \"adr\": {\"voie\": {\"nomvoie\": \"1, boulevard Danièle CASANOVA – Citadelle MIOLLIS\"}, \"cp\": \"20000\", \"ville\": \"Ajaccio\"}, \"coord\": {\"tel\": \"0495740662\", \"mel\": \"ametarra@ametarra.fr\"}, \"urlProfilAcheteur\": \"https://achatpublic.com\", \"classificationOrganisme\": \"7\"}, \"initial\": {\"natureMarche\": {\"services\": \"\"}, \"description\": {\"objet\": \"Marché de service pour l'exécution de la mission de Maintenance Informatique - Fourniture de Logiciel\", \"lieuExecutionLivraison\": {\"voie\": {\"nomvoie\": \"1, boulevard Danièle CASANOVA – Citadelle MIOLLIS\"}, \"cp\": \"20000\", \"ville\": \"Ajaccio\"}}, \"caracteristiques\": {\"variantes\": {\"non\": \"\"}, \"principales\": \"La présente consultation vise à attribuer un marché de service pour l'exécution de la mission de maintenance informatique - fourniture de logiciel. Accord-cadre mono-attributaire à bons de commande avec des missions à prix global et forfaitaire et des missions à prix unitaire.\", \"quantites\": \"Accord-cadre conclu sans minimum, avec un montant maximum de 22 000,00 € HT pour la période initiale. Les montants seront identiques pour chaque période de reconduction. Montant maximum sur l'ensemble de la période de reconduction : 88 000,00 € HT.\"}, \"duree\": {\"nbMois\": \"12\"}, \"conditions\": {\"garanties\": \"Le candidat doit justifier de son aptitude à exercer l'activité professionnelle, de sa capacité économique et financière et de ses capacités techniques et professionnelles. Références de prestations similaires, effectifs, chiffre d'affaires, assurance risques professionnels.\", \"modFinancement\": \"Paiement par virement par la SPL AMETARRA sur fonds propres. Délai de paiement des marchés publics : 60 jours.\", \"formeJuridique\": \"L'offre peut être présentée par une seule entreprise ou par un groupement. En cas de groupement, la forme souhaitée est un groupement solidaire ou conjoint avec mandataire solidaire.\", \"langueFR\": \"\"}, \"justifications\": {\"justificationAutre\": \"Cf Règlement de la consultation.\"}, \"criteres\": {\"criterePondere\": [{\"criterePCT\": \"60\", \"critere\": \"Le prix\"}, {\"criterePCT\": \"40\", \"critere\": \"La valeur technique\"}]}, \"procedure\": {\"procedureAdaptee\": \"\"}, \"delais\": {\"receptionOffres\": \"2026-12-17T12:00:00\", \"validite\": {\"nbJours\": \"120\"}}, \"renseignements\": {\"idMarche\": \"2026-SPL-006\", \"rensgComplt\": \"Retrait du DCE, questions et dépôt des offres obligatoirement par voie dématérialisée sur https://achatpublic.com. Copie de sauvegarde possible à l'adresse de la SPL Ametarra.\"}, \"marcheUnique\": \"\"}}}",
-      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-113937",
-      "_source_categories": [
-        "CDS",
-        "CDC"
-      ],
-      "score": 3.5,
-      "category": "Digital",
-      "categories": [
-        "Digital",
-        "CDS",
-        "CDC"
-      ],
-      "category_color": "#1D4ED8",
-      "budget": null,
-      "days_left": 0,
-      "match_pct": 60,
-      "match_detail": "Pertinence faible",
-      "tier": "medium",
-      "ao_type": "Autre",
-      "ao_legitimacy": 1,
-      "matched_products": [],
-      "matched_rex": [],
-      "matched_tech": [],
-      "matched_expertises": [],
-      "matched_delivery": [],
-      "matched_profils": [],
-      "relevance_summary": [
-        "Objet : Marché de service pour l'exécution de la mission de Maintenance Informatique - Fourniture de Logiciel",
-        "Acheteur : Ametarra spl",
-        "Type d'AO \"Autre\" : légitimité limitée",
-        "Zone géographique : Dept. 20A",
-        "Date limite de réponse : 2026-12-17",
-        "Descripteurs BOAMP : Informatique (prestations de services)"
-      ],
-      "geo_label": "Dept. 20A",
-      "deep_analysis": null,
-      "breakdown": {
-        "stack_match": 3.0,
-        "stack_sub": {
-          "tech_stack": 1,
-          "products": 1,
-          "expertises": 1,
-          "delivery": 1,
-          "profils": 1
-        },
-        "deadline": 5.0,
-        "budget": 3.0,
-        "geo": 2.0
       }
     },
     {
@@ -2610,7 +2281,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -2718,7 +2389,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -2830,7 +2501,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -2938,7 +2609,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -3044,7 +2715,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -3155,7 +2826,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -3189,6 +2860,117 @@
         "deadline": 5.0,
         "budget": 3.0,
         "geo": 5.0
+      }
+    },
+    {
+      "idweb": "26-113496",
+      "id": "26_113496",
+      "contractfolderid": null,
+      "objet": "Maintenance informatique du parc de la Ville de Thuir",
+      "filename": "26-113496",
+      "famille": "FNS",
+      "code_departement": [
+        "66"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-11-23",
+      "datefindiffusion": "2026-12-21",
+      "datelimitereponse": "2026-12-21T12:00:00+00:00",
+      "nomacheteur": "Mairie de Thuir",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "163",
+        "196"
+      ],
+      "dc": [
+        "163",
+        "196"
+      ],
+      "descripteur_libelle": [
+        "Informatique (prestations de services)",
+        "Maintenance"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-113496\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Mairie de Thuir\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-23\", \"DATE_LIMITE_REPONSE\": \"2026-12-21T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-21\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}, {\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"66\", \"RESUME_OBJET\": \"Maintenance informatique du parc de la Ville de Thuir\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Mairie de Thuir\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"21660210200016\", \"ville\": \"THUIR\", \"cp\": \"66300\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1907287\", \"identifiantInterne\": \"26-11-FCS-017-MAPA\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"dst@thuir.fr\", \"telContact\": \"+33 468846767\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Formulaire Dc1 : Déclaration sur l'honneur pour justifier que le candidat n'entre dans aucun des cas d'interdiction de soumissionner\", \"capaciteEcoFin\": \"Autres exigences économiques ou financières : Lettre de candidature (Dc1) Autres exigences économiques ou financières : Déclaration du candidat (Dc2) Assurance responsabilité professionnelle pour les risques : Déclaration appropriée de banques ou preuve d'une assurance pour les risques professionnels Effectif moyen annuel : Déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pour chacune des trois dernières années\", \"capaciteTech\": \"Références sur des services spécifiés : Liste des principales prestations effectuées au cours des trois dernières années, indiquant le montant, la date et le destinataire. Elles sont prouvées par des attestations du destinataire ou, à défaut, par une déclaration du candidat Outils, usines ou équipements techniques : Déclaration indiquant l'outillage, le matériel et l'équipement technique dont le candidat dispose pour la réalisation du contrat Mesures de gestion environnementale : Indication des mesures de gestion environnementale que le candidat pourra appliquer lors de l'exécution du contrat\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2026-12-21T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Acheteur(s) habilité(s) à passer les marchés subséquents ou bons de commande\", \"criteresAttrib\": \"énoncé dans le Rc\"}, \"natureMarche\": {\"intitule\": \"Maintenance informatique du parc de la Ville de Thuir\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"50312000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"L'accord-cadre sera exécuté par l'émission de bons de commande\", \"lieuExecution\": \"FRJ15 - Pyrénées-Orientales, Parc informatique de la Ville\\n66300\\nThuir\", \"dureeMois\": \"12\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-113496",
+      "_source_categories": [
+        "CDS",
+        "CDC"
+      ],
+      "score": 3.5,
+      "category": "Digital",
+      "categories": [
+        "Digital",
+        "CDS",
+        "CDC"
+      ],
+      "category_color": "#1D4ED8",
+      "budget": null,
+      "days_left": 3,
+      "match_pct": 60,
+      "match_detail": "Pertinence faible",
+      "tier": "medium",
+      "ao_type": "Autre",
+      "ao_legitimacy": 1,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Maintenance informatique du parc de la Ville de Thuir",
+        "Acheteur : Mairie de Thuir",
+        "Type d'AO \"Autre\" : légitimité limitée",
+        "Zone géographique : Dept. 66",
+        "Date limite de réponse : 2026-12-21",
+        "Descripteurs BOAMP : Informatique (prestations de services), Maintenance"
+      ],
+      "geo_label": "Dept. 66",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 3.0,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1.5,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 5.0,
+        "budget": 3.0,
+        "geo": 2.0
       }
     },
     {
@@ -3255,17 +3037,19 @@
       "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"GIP CARIF OREF (976)\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13002206400013\", \"ville\": \"Mamoudzou\", \"cp\": \"97600\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://www.marches-securises.fr\", \"identifiantInterne\": \"2026_16_PLAT SPRO_GIPCO\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"oui\": {\"mesuresConfurlConfidentialite\": \"https://www.marches-securises.fr\"}}, \"nomContact\": \"CHANFI\", \"adresseMailContact\": \"echanfi@gipco976.fr\", \"telContact\": \"+33 639070488\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"VOIR RC\", \"capaciteEcoFin\": \"VOIR RC\", \"capaciteTech\": \"VOIR RC\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-12-21T12:00:00\", \"presOffres\": {\"exigee\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}}, \"natureMarche\": {\"intitule\": \"Conception, réalisation, déploiement, hébergement et maintenance de la plateforme numérique du Service Public Régional de l’Orientation (SPRO) de Mayotte\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72000000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Le contrat porte sur la conception, la réalisation, le déploiement, l’hébergement et la maintenance de la plateforme numérique du SPRO de Mayotte. Elle comprend quatre briques reposant sur un socle commun de données : le portail public « Orientation Mayotte », la cartographie interactive des points d’accueil, le tableau de bord partagé à trois niveaux et la plateforme collaborative des professionnels. Le détail figure au cahier des clauses techniques particulières (CCTP).\", \"lieuExecution\": \"Mayotte\", \"dureeMois\": \"48\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": \"\"}, \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
       "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-117706",
       "_source_categories": [
-        "CDS"
+        "CDS",
+        "CDC"
       ],
       "score": 3.5,
       "category": "Digital",
       "categories": [
         "Digital",
-        "CDS"
+        "CDS",
+        "CDC"
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 4,
+      "days_left": 3,
       "match_pct": 70,
       "match_detail": "Audit & Urbanisation SI · E-commerce & Digital · MigratorFlow",
       "tier": "high",
@@ -3308,6 +3092,120 @@
         "deadline": 5.0,
         "budget": 3.0,
         "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-105287",
+      "id": "26_105287",
+      "contractfolderid": "ee2f0c5d-e5f8-4335-bccb-68423f41d23e",
+      "objet": "PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE DATE LIMITE DE REMISE DES OFFRES : 21 DECEMBRE",
+      "filename": "26-105287",
+      "famille": "JOUE",
+      "code_departement": [
+        "75"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-10-30",
+      "datefindiffusion": "2026-12-21",
+      "datelimitereponse": "2026-12-21T14:00:00+00:00",
+      "nomacheteur": "AMF..",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "196",
+        "454",
+        "171"
+      ],
+      "dc": [
+        "196",
+        "454",
+        "171"
+      ],
+      "descripteur_libelle": [
+        "Maintenance",
+        "Informatique (maintenance serveurs et réseaux)",
+        "Site internet"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-105287\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"AMF..\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-10-30\", \"DATE_LIMITE_REPONSE\": \"2026-12-21T14:00:00.000+01:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-21\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}, {\"CODE\": \"454\", \"LIBELLE\": \"Informatique (maintenance serveurs et réseaux)\"}, {\"CODE\": \"171\", \"LIBELLE\": \"Site internet\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"75\", \"RESUME_OBJET\": \"PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE DATE LIMITE DE REMISE DES OFFRES : 21 DECEMBRE\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.amf-france.org/fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"AMF\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"17 PLACE DE LA BOURSE\", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75002\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"11000023900019\"}, \"cac:Contact\": {\"cbc:Name\": \"Daouda COUNDOUL\", \"cbc:Telephone\": \"01 53 45 60 40\", \"cbc:ElectronicMail\": \"d.coundoul@amf-france.org\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"TRIBUNAL ADMINISTRATIF DE PARIS (TA)\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"HOTEL D AUMONT 7 RUE DE JOUY \", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75004\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17750005500013\"}, \"cac:Contact\": {\"cbc:Name\": \"Greffe Tribunal administratif de Paris\", \"cbc:Telephone\": \"01 44 59 44 00\", \"cbc:ElectronicMail\": \"greffe.ta-paris@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"d37c790b-0b05-4a4a-b0d5-e7339e1bdb34\"}, \"cbc:ContractFolderID\": \"ee2f0c5d-e5f8-4335-bccb-68423f41d23e\", \"cbc:IssueDate\": \"2026-10-29+01:00\", \"cbc:IssueTime\": \"11:45:29.000+01:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"econ-aff\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2026_005\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72267100\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"2026_005\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3081329?orgAcronyme=a4n\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cbc:CompanyLegalFormCode\": {\"@listName\": \"required\", \"#text\": \"true\"}, \"cbc:CompanyLegalForm\": {\"@languageID\": \"FRA\", \"#text\": \"Les candidats sont autorisés à se présenter seuls ou associés, selon les termes de l’article R2142-19 du Code de la commande publique, sous forme de groupement. Le groupement peut être conjoint ou solidaire. En cas de choix d’un groupement conjoint, le présent marché prévoit que le mandataire du groupement est solidaire, pour l’exécution de l’accord-cadre, de chacun des membres du groupement pour ses obligations contractuelles.\"}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"missing-info-submission\", \"#text\": \"late-none\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"not-known\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3081329?orgAcronyme=a4n\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"5\"}}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-12-21+01:00\", \"cbc:EndTime\": \"14:00:00.000+01:00\"}, \"cac:AdditionalInformationRequestPeriod\": {\"cbc:EndDate\": \"2026-12-11+01:00\", \"cbc:EndTime\": \"14:00:00.000+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"1\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2026_005\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"3000000\"}}}}}, \"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1200000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72267100\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:Region\": \"anyw-cou\", \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"24\"}}, \"cac:ContractExtension\": {\"cbc:OptionsDescription\": {\"@languageID\": \"FRA\", \"#text\": \"L’Accord-cadre peut être reconduit tacitement par l’AMF, par périodes de douze (12) mois.\"}, \"cbc:MaximumNumberNumeric\": \"2\", \"cac:Renewal\": {\"cac:Period\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"la durée totale de l’Accord-cadre ne pourra exceder quatre (4) années.\"}}}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105287",
+      "_source_categories": [
+        "CDS",
+        "CDC"
+      ],
+      "score": 3.5,
+      "category": "Digital",
+      "categories": [
+        "Digital",
+        "CDS",
+        "CDC"
+      ],
+      "category_color": "#1D4ED8",
+      "budget": null,
+      "days_left": 3,
+      "match_pct": 60,
+      "match_detail": "Pertinence faible",
+      "tier": "medium",
+      "ao_type": "Autre",
+      "ao_legitimacy": 1,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE DATE LIMITE DE REMISE DES OFFRES : 21 ",
+        "Acheteur : AMF..",
+        "Type d'AO \"Autre\" : légitimité limitée",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2026-12-21",
+        "Descripteurs BOAMP : Maintenance, Informatique (maintenance serveurs et réseaux), Site internet"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 3.0,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1.5,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 5.0,
+        "budget": 3.0,
+        "geo": 5.0
       }
     },
     {
@@ -3378,7 +3276,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 20,
+      "days_left": 19,
       "match_pct": 60,
       "match_detail": "MigratorFlow",
       "tier": "medium",
@@ -3496,7 +3394,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 21,
+      "days_left": 20,
       "match_pct": 70,
       "match_detail": "C# · Asp.Net · REX B&B Hotels — Plateforme Web & Mobile AI-native, 4.2M€",
       "tier": "high",
@@ -3621,7 +3519,7 @@
       ],
       "category_color": "#DC2626",
       "budget": null,
-      "days_left": 25,
+      "days_left": 24,
       "match_pct": 70,
       "match_detail": "IAM & Sécurité",
       "tier": "high",
@@ -3730,7 +3628,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 27,
+      "days_left": 26,
       "match_pct": 70,
       "match_detail": "IAM & Sécurité",
       "tier": "high",
@@ -3841,7 +3739,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 29,
+      "days_left": 28,
       "match_pct": 70,
       "match_detail": "Python · Angular",
       "tier": "high",
@@ -3951,7 +3849,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 29,
+      "days_left": 28,
       "match_pct": 70,
       "match_detail": "IAM & Sécurité · E-commerce & Digital",
       "tier": "high",
@@ -4060,7 +3958,7 @@
       ],
       "category_color": "#D97706",
       "budget": null,
-      "days_left": 32,
+      "days_left": 31,
       "match_pct": 90,
       "match_detail": "TMA / Maintenance applicative · IAM & Sécurité",
       "tier": "high",
@@ -4152,7 +4050,7 @@
             "label": "Échéance",
             "score": 2.0,
             "score_label": "Faible",
-            "detail": "J-32",
+            "detail": "J-31",
             "weight_pct": 20
           },
           {
@@ -4278,7 +4176,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 33,
+      "days_left": 32,
       "match_pct": 90,
       "match_detail": "TMA / Maintenance applicative · E-commerce & Digital · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "high",
@@ -4376,7 +4274,7 @@
             "label": "Échéance",
             "score": 2.0,
             "score_label": "Faible",
-            "detail": "J-33",
+            "detail": "J-32",
             "weight_pct": 20
           },
           {
@@ -4509,7 +4407,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 49,
+      "days_left": 48,
       "match_pct": 90,
       "match_detail": "Régie / AT · IAM & Sécurité",
       "tier": "high",
@@ -4601,7 +4499,7 @@
             "label": "Échéance",
             "score": 1.0,
             "score_label": "Non couvert",
-            "detail": "J-49",
+            "detail": "J-48",
             "weight_pct": 20
           },
           {
@@ -4654,116 +4552,6 @@
         "deadline": 1.0,
         "budget": 3.0,
         "geo": 2.0
-      }
-    },
-    {
-      "idweb": "26-106977",
-      "id": "26_106977",
-      "contractfolderid": null,
-      "objet": "Maintenance des scanners des plates-formes d’acquisition de données installées dans les établissements de services informatique (ESI) de la direction générale des finances publiques (DGFIP).",
-      "filename": "26-106977",
-      "famille": "FNS",
-      "code_departement": [
-        "93"
-      ],
-      "code_departement_prestation": null,
-      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
-      "dateparution": "2026-11-03",
-      "datefindiffusion": "2026-12-17",
-      "datelimitereponse": "2026-12-17T17:00:00+00:00",
-      "nomacheteur": "D.R.S.",
-      "titulaire": null,
-      "perimetre": "FNSimple",
-      "type_procedure": "OUVERT",
-      "soustype_procedure": null,
-      "procedure_libelle": "Procédure Ouverte",
-      "procedure_categorise": "OUVERT/",
-      "nature": "APPEL_OFFRE",
-      "sousnature": null,
-      "nature_libelle": "Avis de marché",
-      "sousnature_libelle": null,
-      "nature_categorise": "appeloffre/standard",
-      "nature_categorise_libelle": "Avis de marché/",
-      "criteres": [
-        "environnementaux"
-      ],
-      "marche_public_simplifie": null,
-      "marche_public_simplifie_label": null,
-      "etat": "INITIAL",
-      "descripteur_code": [
-        "196",
-        "162"
-      ],
-      "dc": [
-        "196",
-        "162"
-      ],
-      "descripteur_libelle": [
-        "Maintenance",
-        "Informatique (matériel)"
-      ],
-      "type_marche": [
-        "SERVICES"
-      ],
-      "type_marche_facette": [
-        "Services"
-      ],
-      "type_avis": [
-        "5",
-        "1"
-      ],
-      "annonce_lie": null,
-      "annonces_anterieures": null,
-      "source_schema": "3.2.5",
-      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-106977\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"D.R.S.\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-03\", \"DATE_LIMITE_REPONSE\": \"2026-12-17T17:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-17\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}, {\"CODE\": \"162\", \"LIBELLE\": \"Informatique (matériel)\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"93\", \"RESUME_OBJET\": \"Maintenance des scanners des plates-formes d’acquisition de données installées dans les établissements de services informatique (ESI) de la direction générale des finances publiques (DGFIP).\"}}",
-      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Direction générale des finances publiques - DRS\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13000495500626\", \"ville\": \"Montreuil Cedex\", \"cp\": \"93186\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3085824?orgAcronyme=a4n\", \"identifiantInterne\": \"DGFIP-DRS-2500079\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Franck BALESTRA\", \"adresseMailContact\": \"franck.balestra@dgfip.finances.gouv.fr\", \"telContact\": \"+33 141635849\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"une déclaration sur l'honneur pour justifier qu'il n'entre dans aucun des cas mentionnés aux articles  L2141-1 à L2141-5 et L2141-7 à L2141-11 du code de la commande publique et notamment qu'il est en règle au regard des articles L. 5212-1 à L. 5212-11 du code du travail concernant l'emploi des travailleurs handicapés.\", \"capaciteEcoFin\": \"une déclaration concernant le chiffre d'affaires global du candidat et le chiffre d'affaires du domaine d'activité faisant l'objet du marché public, portant sur les trois derniers exercices disponibles, dans la mesure où les informations sur ces chiffres d'affaires sont disponibles.\", \"capaciteTech\": \"une déclaration indiquant les effectifs moyens annuels du candidat et l’importance du personnel d’encadrement pendant les trois dernières années ;une liste des principales livraisons effectuées ou des principaux services fournis au cours des trois dernières années, indiquant le montant, la date et le destinataire public ou privé. Les livraisons et les prestations de services sont prouvées par des attestations du destinataire ou, à défaut, par une déclaration de l'opérateur économique ;\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-12-17T17:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"criteresAttrib\": \"Offre économiquement la plus avantageuse appréciée en fonction des critères pondérés énoncés ci-dessous (ceux-ci sont détaillés en annexe 1 du réglement de consultation).     1. critère prix (pour 50 %)     2. critère qualité technique de l’offre  (pour 40 %)     3. critère qualité environnementale de la solution proposée (pour 10 %)\"}, \"natureMarche\": {\"intitule\": \"Maintenance des scanners des plates-formes d’acquisition de données installées dans les ESI.  \", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"50323100\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Maintenance des scanners des plates-formes d’acquisition de données installées dans les ESI.  \", \"lieuExecution\": \"Angers, Reims\", \"dureeMois\": \"48\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"valeur\": \"130000\"}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"informComplementaire\": {\"non\": \"\", \"autresInformComplementaire\": \"Le marché est un accord-cadre à bons de commande au sens des articles L2125-1-1° et R2162-1 à R2162-6 du code de la commande publique. Le marché ne comprend pas de montant minimum. Le montant maximum est fixé à 135 000 euro(s) HT. 1) Date prévisionnelle de début des prestations : 23/06/2027. 2) Obtention du dossier de consultation : le dossier de consultation (DCE) est disponible sur la PLACE (plate-forme des achats de l'Etat) à l'adresse suivante : www.marches-publics.gouv.fr. Il peut être téléchargé de façon anonyme, mais l’entreprise ne pourra alors pas être prévenue automatiquement en cas de modification ou de complément apporté au DCE. Il est donc fortement conseillé aux candidats de remplir le formulaire de renseignement lors du retrait du DCE. Ce formulaire permet au candidat de renseigner le nom de son organisme, le numéro SIREN ou SIRET pour les entreprises ou établissements en France ou un identifiant national pour les entreprises établies hors de la France, le nom de la personne physique téléchargeant les documents et une adresse permettant de façon certaine une correspondance électronique, en particulier pour les éventuels compléments apportés au dossier de consultation (précisions, réponses, rectifications). La référence de la consultation est la suivante : DGFiP-DRS-2500079 Afin de pouvoir lire les documents mis à disposition par la personne publique, les candidats devront disposer des logiciels permettant de lire les formats suivants : .doc  (Word), .xls (Excel), .pdf (Acrobat Reader), .odt et .ods (Open Office), .zip (archives compressées). 3) Les demandes d’informations complémentaires sont transmises par voie électronique au plus tard le 07/12/2026 sur la Plate-forme des Achats de l’État (PLACE) à l'adresse suivante : www.marches-publics.gouv.fr. 4 ) Mode de transmission des offres : les dossiers des candidats sont transmis par voie dématérialisée sur la PLACE (www.marches-publics.gouv.fr).Conformément à l'article R2132-7 du code de la commande publique, les candidatures et les offres sont transmises sous forme électronique par le biais de la PLACE mentionnée au point 3 ci-dessus. Toute candidature ou offre transmise sous forme papier sera automatiquement rejetée (à l'exception de la copie de sauvegarde prévue à l'article R2132-11 du code). Pour présenter sa candidature, le candidat utilise soit le DUME de la procédure intégré à la consultation sur la PLACE, soit les formulaires Dc1 et Dc2 téléchargeables sur le site de la direction des Affaires Juridiques à l'adresse suivante : https://www.economie.gouv.fr/daj/formulaires-declaration-ducandidat. 5) Attribution du marché : le pouvoir adjudicateur demandera au seul candidat auquel il est envisagé d'attribuer le marché de produire les documents listés aux articles R2143-6 à 10 du code. Conformément à l'article R2144-7 du code, si le candidat ne fournit pas dans les délais les documents demandés ou ne peut justifier ne pas être dans un cas d'interdiction de soumissionner, le candidat sera éliminé.\"}}}}",
-      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-106977",
-      "_source_categories": [
-        "CDS",
-        "CDC"
-      ],
-      "score": 3.0,
-      "category": "Autre",
-      "categories": [
-        "CDS",
-        "CDC"
-      ],
-      "category_color": "#6B7280",
-      "budget": 130000.0,
-      "days_left": 0,
-      "match_pct": 21,
-      "match_detail": "Pertinence faible",
-      "tier": "low",
-      "ao_type": "Autre",
-      "ao_legitimacy": 1,
-      "matched_products": [],
-      "matched_rex": [],
-      "matched_tech": [],
-      "matched_expertises": [],
-      "matched_delivery": [],
-      "matched_profils": [],
-      "relevance_summary": [
-        "Objet : Maintenance des scanners des plates-formes d’acquisition de données installées dans les établissements de services informatique (ESI) de la direction ",
-        "Acheteur : D.R.S.",
-        "Type d'AO \"Autre\" : légitimité limitée",
-        "Zone géographique : Île-de-France",
-        "Date limite de réponse : 2026-12-17",
-        "Descripteurs BOAMP : Maintenance, Informatique (matériel)"
-      ],
-      "geo_label": "Île-de-France",
-      "deep_analysis": null,
-      "breakdown": {
-        "stack_match": 1.1,
-        "stack_sub": {
-          "tech_stack": 1,
-          "products": 1,
-          "expertises": 1.5,
-          "delivery": 1,
-          "profils": 1
-        },
-        "deadline": 5.0,
-        "budget": 4,
-        "geo": 5.0
       }
     },
     {
@@ -4842,7 +4630,7 @@
       ],
       "category_color": "#DC2626",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 30,
       "match_detail": "IAM & Sécurité · REX McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
       "tier": "low",
@@ -4965,7 +4753,7 @@
       ],
       "category_color": "#DC2626",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 30,
       "match_detail": "IAM & Sécurité · REX McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
       "tier": "low",
@@ -5084,7 +4872,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": 0.0,
-      "days_left": 4,
+      "days_left": 3,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -5192,7 +4980,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": 0.0,
-      "days_left": 4,
+      "days_left": 3,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -5226,6 +5014,226 @@
         "deadline": 5.0,
         "budget": 1,
         "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-111572",
+      "id": "26_111572",
+      "contractfolderid": "0a1ca302-73c5-4a67-83b5-d9b4c9850881",
+      "objet": "AMOA PROJETS DATA",
+      "filename": "26-111572",
+      "famille": "JOUE",
+      "code_departement": [
+        "75"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-11-18",
+      "datefindiffusion": "2026-12-22",
+      "datelimitereponse": "2026-12-21T12:00:00+00:00",
+      "nomacheteur": "Groupement d'intérêt public Modernisation des déclarations sociales (GIP-MDS)",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "453"
+      ],
+      "dc": [
+        "453"
+      ],
+      "descripteur_libelle": [
+        "Informatique (assistance)"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-111572\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Groupement d'intérêt public Modernisation des déclarations sociales (GIP-MDS)\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-18\", \"DATE_LIMITE_REPONSE\": \"2026-12-21T14:00:00+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-22\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"453\", \"LIBELLE\": \"Informatique (assistance)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"75\", \"RESUME_OBJET\": \"AMOA PROJETS DATA\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:EndpointID\": \"www.achatpublic.com\", \"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Groupement d'intérêt public Modernisation des déclarations sociales (GIP-MDS)\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"4-14 rue Ferrus\", \"cbc:CityName\": \"Paris\", \"cbc:PostalZone\": \"75014\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"18751249600030\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0158104807\", \"cbc:ElectronicMail\": \"ny.manan@gip-mds.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"https://paris.tribunal-administratif.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"tribunal administratif de Paris\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"7 RUE DE JOUY\", \"cbc:CityName\": \"PARIS\", \"cbc:PostalZone\": \"75004\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"177 500 055 00013\"}, \"cac:Contact\": {\"cbc:Telephone\": \"0144594400\", \"cbc:ElectronicMail\": \"greffe.ta-paris@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"6c439ca8-8dbe-43e4-b290-62aae52ad14d\"}, \"cbc:ContractFolderID\": \"0a1ca302-73c5-4a67-83b5-d9b4c9850881\", \"cbc:IssueDate\": \"2026-11-17+02:00\", \"cbc:IssueTime\": \"13:50:04+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"body-pl\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"soc-pro\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": {\"cbc:ID\": \"Code de la commande publique\"}, \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"386\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"AMOA PROJETS DATA\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"La présente procédure a pour objet l'assistance à maitrise d'ouvrage du GIP-MDS pour la réalisation de projets portant sur des projets Data.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"4000000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"79311000\"}}, \"cac:AdditionalCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72220000\"}}, \"cac:RealizedLocation\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le présent marché est passé sous la forme d'un accord-cadre multi attributaire et exécuté par l'émission de bons de commande. 2 titulaires seront retenus. Les missions et bons de commandes correspondant seront émis sans négociation ni remise en concurrence selon la méthode dite « en cascade » : Le titulaire 1 (candidat retenu en 1ere position suite à l'analyse des offres) sera sollicité en priorité. Si celui-ci n'est pas en mesure de répondre dans les délais exigés et/ou de manière satisfaisante, le GIPMDS s'adressera au titulaire 2 (candidat retenu en 2nd position suite à l'analyse des offres). Les modalités de fonctionnement sont détaillées au CCAP L'accord-cadre est conclu pour une durée de 1 an, renouvelable 3 fois.\"}, \"cac:Address\": {\"cbc:StreetName\": \"4-14 rue Ferrus\", \"cbc:CityName\": \"Paris\", \"cbc:PostalZone\": \"75014\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"386\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"www.achatpublic.com\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"50\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"1.\\t50% pour la valeur technique répartie de la manière suivante :\\n•\\tDémarche générale proposée (30%)\\n•\\tProfils et équipes proposés (20%)\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"10\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"responsabilité numérique\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"40\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"prix calculé d'après la simulation financière\"}}]}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"www.achatpublic.com\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"6\"}}, \"cac:AppealTerms\": {\"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-12-21+02:00\", \"cbc:EndTime\": \"14:00:00+02:00\"}, \"cac:AdditionalInformationRequestPeriod\": {\"cbc:EndDate\": \"2026-12-11+02:00\", \"cbc:EndTime\": \"17:00:00+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"99\"}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"1\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"AMOA PROJETS DATA\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Assistance à maitrise d'ouvrage du GIP-MDS pour la réalisation de projets portant sur des projets Data.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:SMESuitableIndicator\": \"false\", \"cac:ProcurementAdditionalType\": {\"cbc:ProcurementTypeCode\": {\"@listName\": \"gpp-criteria\", \"#text\": \"eu\"}}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"4000000\"}}}}}, \"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"4000000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"79311000\"}}, \"cac:AdditionalCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72220000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:StreetName\": \"4-14 rue Ferrus\", \"cbc:CityName\": \"Paris\", \"cbc:PostalZone\": \"75014\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"4\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-111572",
+      "_source_categories": [
+        "CDS",
+        "CDC"
+      ],
+      "score": 3.0,
+      "category": "IA",
+      "categories": [
+        "IA",
+        "CDS",
+        "CDC"
+      ],
+      "category_color": "#7C3AED",
+      "budget": null,
+      "days_left": 3,
+      "match_pct": 27,
+      "match_detail": "MOA / AMOA",
+      "tier": "low",
+      "ao_type": "Dev IA/ML/GenAI",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [
+        "MOA / AMOA"
+      ],
+      "relevance_summary": [
+        "Objet : AMOA PROJETS DATA",
+        "Acheteur : Groupement d'intérêt public Modernisation des déclarations sociales (GIP-MDS)",
+        "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
+        "Profils demandés : MOA / AMOA",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2026-12-21",
+        "Descripteurs BOAMP : Informatique (assistance)"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.4,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1.5,
+          "delivery": 1,
+          "profils": 3
+        },
+        "deadline": 5.0,
+        "budget": 3.0,
+        "geo": 5.0
+      }
+    },
+    {
+      "idweb": "26-107572",
+      "id": "26_107572",
+      "contractfolderid": "95f82b90-59ea-4b21-bb0f-1d5b71f1dec9",
+      "objet": "26_10Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhérents de la CAIH",
+      "filename": "26-107572",
+      "famille": "JOUE",
+      "code_departement": [
+        "69",
+        "75"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-11-06",
+      "datefindiffusion": "2026-12-21",
+      "datelimitereponse": "2026-12-21T12:30:00+00:00",
+      "nomacheteur": "69 CAIH",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": null,
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "453"
+      ],
+      "dc": [
+        "453"
+      ],
+      "descripteur_libelle": [
+        "Informatique (assistance)"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-107572\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"69 CAIH\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-06\", \"DATE_LIMITE_REPONSE\": \"2026-12-21T12:30:00.000+01:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-21\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"453\", \"LIBELLE\": \"Informatique (assistance)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": [\"69\", \"75\"], \"RESUME_OBJET\": \"26_10Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhérents de la CAIH\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"CAIH\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"83-85 BOULEVARD VIVIER MERLE\", \"cbc:CityName\": \"LYON\", \"cbc:PostalZone\": \"69003\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRK26\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"80076579400022\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 6 09 77 27 14\", \"cbc:ElectronicMail\": \"juridique@caih-sante.org\"}}}, {\"efac:Company\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal administratif de Lyon\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"184 rue du DUGUESCLIN\", \"cbc:CityName\": \"Lyon\", \"cbc:PostalZone\": \"69433\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRK26\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17690005800015\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 4 87 63 50 00\", \"cbc:ElectronicMail\": \"greffe.ta-lyon@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": {\"@schemeName\": \"notice-id\", \"#text\": \"2.3\"}, \"cbc:CustomizationID\": {\"@schemeName\": \"notice-id\", \"#text\": \"eforms-sdk-1.13\"}, \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"3354e39c-257c-4bb7-8fab-f0782ce27cde\"}, \"cbc:ContractFolderID\": \"95f82b90-59ea-4b21-bb0f-1d5b71f1dec9\", \"cbc:IssueDate\": \"2026-11-05+01:00\", \"cbc:IssueTime\": \"11:03:19.000+01:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr/entreprise\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"body-pl\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"health\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:ProcurementLegislationDocumentReference\": [{\"cbc:ID\": \"LocalLegalBasis\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}, {\"cbc:ID\": \"CrossBorderLaw\", \"cbc:DocumentDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Sans objet\"}}], \"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"26_10\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhérents de la CAIH\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhérents de la CAIH\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:ProcurementAdditionalType\": {\"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"supplies\"}}, \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"100000000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:Region\": \"anyw\"}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"26_10\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3099862?orgAcronyme=x7c\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"not-known\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}], \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3099862?orgAcronyme=x7c\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"TRIBUNAL ADMINISTRATIF Lyon\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}, \"cac:MediationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"true\", \"cbc:ElectronicPaymentUsageIndicator\": \"true\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-12-21+01:00\", \"cbc:EndTime\": \"12:30:00.000+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"100\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"26_10\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhérents de la CAIH\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhérents de la CAIH\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"100000000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:Region\": \"anyw\"}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"48\"}}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-107572",
+      "_source_categories": [
+        "CDS",
+        "CDC"
+      ],
+      "score": 3.0,
+      "category": "Autre",
+      "categories": [
+        "CDS",
+        "CDC"
+      ],
+      "category_color": "#6B7280",
+      "budget": null,
+      "days_left": 3,
+      "match_pct": 27,
+      "match_detail": "TMA / Maintenance applicative",
+      "tier": "low",
+      "ao_type": "TMA / Maintenance applicative",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [
+        "TMA / Maintenance applicative"
+      ],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : 26_10Accompagnement, intégration, déploiement, exploitation, maintien en conditions opérationnelles et évolution de projets IoT et IoMT Pour les adhér",
+        "Acheteur : 69 CAIH",
+        "Type d'AO \"TMA / Maintenance applicative\" : forte légitimité Harington",
+        "Mode de delivery : TMA / Maintenance applicative",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2026-12-21",
+        "Descripteurs BOAMP : Informatique (assistance)"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.4,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1,
+          "delivery": 3,
+          "profils": 1
+        },
+        "deadline": 5.0,
+        "budget": 3.0,
+        "geo": 5.0
       }
     },
     {
@@ -5297,7 +5305,7 @@
       ],
       "category_color": "#D97706",
       "budget": null,
-      "days_left": 4,
+      "days_left": 3,
       "match_pct": 31,
       "match_detail": "Régie / AT · TMA / Maintenance applicative",
       "tier": "low",
@@ -5408,7 +5416,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -5512,7 +5520,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 19,
+      "days_left": 18,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -5619,7 +5627,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 22,
+      "days_left": 21,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -5650,7 +5658,7 @@
           "delivery": 1,
           "profils": 1
         },
-        "deadline": 3.5,
+        "deadline": 4.0,
         "budget": 3.0,
         "geo": 2.0
       }
@@ -5723,7 +5731,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 26,
+      "days_left": 25,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -5834,7 +5842,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 32,
+      "days_left": 31,
       "match_pct": 70,
       "match_detail": "RSE & Impact",
       "tier": "high",
@@ -5943,7 +5951,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 33,
+      "days_left": 32,
       "match_pct": 70,
       "match_detail": "IAM & Sécurité",
       "tier": "high",
@@ -6053,7 +6061,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 34,
+      "days_left": 33,
       "match_pct": 70,
       "match_detail": "IAM & Sécurité · E-commerce & Digital · REX EDF — Plateforme digitale énergie, consortium 4 ESN",
       "tier": "high",
@@ -6176,7 +6184,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 35,
+      "days_left": 34,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -6213,21 +6221,21 @@
       }
     },
     {
-      "idweb": "26-114799",
-      "id": "26_114799",
+      "idweb": "26-122418",
+      "id": "26_122418",
       "contractfolderid": null,
-      "objet": "Réalisation d'un panorama numérique de presse et médias pour le Département de l'Isère",
-      "filename": "26-114799",
+      "objet": "Prestation de service de reprise et de développement d'une application Web de gestion des membres et des activités, spécifique au Gip Cannes Seniors Le Club",
+      "filename": "26-122418",
       "famille": "FNS",
       "code_departement": [
-        "38"
+        "6"
       ],
       "code_departement_prestation": null,
       "famille_libelle": "Marchés entre 90 k€ et seuils européens",
-      "dateparution": "2026-11-26",
-      "datefindiffusion": "2026-12-17",
-      "datelimitereponse": "2026-12-17T12:00:00+00:00",
-      "nomacheteur": "Département de l'Isère",
+      "dateparution": "2026-12-17",
+      "datefindiffusion": "2027-01-21",
+      "datelimitereponse": "2027-01-21T12:00:00+00:00",
+      "nomacheteur": "Cannes Seniors Le Club",
       "titulaire": null,
       "perimetre": "FNSimple",
       "type_procedure": "OUVERT",
@@ -6240,26 +6248,21 @@
       "sousnature_libelle": null,
       "nature_categorise": "appeloffre/standard",
       "nature_categorise_libelle": "Avis de marché/",
-      "criteres": [
-        "environnementaux"
-      ],
+      "criteres": null,
       "marche_public_simplifie": null,
       "marche_public_simplifie_label": null,
       "etat": "INITIAL",
       "descripteur_code": [
-        "274",
-        "285",
-        "463"
+        "163",
+        "186"
       ],
       "dc": [
-        "274",
-        "285",
-        "463"
+        "163",
+        "186"
       ],
       "descripteur_libelle": [
-        "Prestations de services",
-        "Publicité, Communication",
-        "Numérisation"
+        "Informatique (prestations de services)",
+        "Logiciel"
       ],
       "type_marche": [
         "SERVICES"
@@ -6274,24 +6277,24 @@
       "annonce_lie": null,
       "annonces_anterieures": null,
       "source_schema": "3.2.5",
-      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-114799\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Département de l'Isère\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-26\", \"DATE_LIMITE_REPONSE\": \"2026-12-17T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-17\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"274\", \"LIBELLE\": \"Prestations de services\"}, {\"CODE\": \"285\", \"LIBELLE\": \"Publicité, Communication\"}, {\"CODE\": \"463\", \"LIBELLE\": \"Numérisation\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"38\", \"RESUME_OBJET\": \"Réalisation d'un panorama numérique de presse et médias pour le Département de l'Isère\"}}",
-      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Département de l'Isère\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"22380001200013\", \"ville\": \"Grenoble\", \"cp\": \"38022\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1909363\", \"identifiantInterne\": \"A26DRE-MC028\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Magali Cebola\", \"telContact\": \"+33 476003838\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Formulaire Dc1 : Déclaration sur l'honneur pour justifier que le candidat n'entre dans aucun des cas d'interdiction de soumissionner\", \"capaciteEcoFin\": \"Autres exigences économiques ou financières : Habilitation du mandataire en cas de groupement Chiffre d'affaires annuel spécifique : Déclaration concernant le chiffre d'affaires global et le chiffre d'affaires concernant les prestations objet du contrat, réalisées au cours des trois derniers exercices disponibles Autres exigences économiques ou financières : Tout autre document permettant au candidat de faire la preuve de sa capacité financière, si celui-ci est objectivement dans l'impossibilité de produire le ou les documents mentionnés ci-dessus pour justifier de cette capacité Autres exigences économiques ou financières : Pour justifier des capacités financières d'un ou de sous-traitants, le candidat produit les mêmes documents concernant le sous-traitant que ceux exigés des candidats par l'acheteur public. En outre, pour justifier qu'il dispose des capacités de ces sous-traitants pour  l'exécution du  contrat, le candidat produit soit le contrat de  sous-traitance, soit un engagement écrit des sous-traitants Effectif moyen annuel : Déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pour chacune des trois dernières années\", \"capaciteTech\": \"Références sur des services spécifiés : Liste des principales prestations effectuées au cours des trois dernières années, indiquant le montant, la date et le destinataire. Elles sont prouvées par des attestations du destinataire ou, à défaut, par une déclaration du candidat\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2026-12-17T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Acheteur(s) habilité(s) à passer les marchés subséquents ou bons de commande\", \"criteresAttrib\": \"Pertinence de la méthodologie technique d'élaboration, d'envoi et de stockage du panorama de presse : 20%\\nPertinence du traitement de l'information : 15%\\nPertinence de la sobriété environnementale mise en place concernant la production et la diffusion numériques  : 5%\\nPrix des prestations : 60%\"}, \"natureMarche\": {\"intitule\": \"Réalisation d'un panorama numérique de presse et médias pour le Département de l'Isère\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"92400000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"L'accord-cadre sera exécuté par l'émission de bons de commande.\\nLe contrat  est susceptible d'être reconduit dans les conditions du cahier des charges.\\nLes prestations sont réglées par des prix unitaires.\\nLe présent marché a pour objet la réalisation d'un panorama numérique quotidien de la presse et des médias pour le Département de l'Isère. Une fois par semaine, ce panorama de presse sera complété par un supplément Culture et Patrimoine.\\nLa mission du prestataire consiste à veiller, recueillir, traiter et restituer l'ensemble des informations diffusées par la presse et les médias correspondant aux mots clefs de surveillance définis par le Département de l'Isère\", \"lieuExecution\": \"FRK24 - Isère\", \"dureeMois\": \"12\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
-      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-114799",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-122418\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Cannes Seniors Le Club\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-17\", \"DATE_LIMITE_REPONSE\": \"2027-01-21T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-21\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}, {\"CODE\": \"186\", \"LIBELLE\": \"Logiciel\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"06\", \"RESUME_OBJET\": \"Prestation de service de reprise et de développement d'une application Web de gestion des membres et des activités, spécifique au Gip Cannes Seniors Le Club\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Cannes Seniors Le Club\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"18061922300027\", \"ville\": \"CANNES\", \"cp\": \"06400\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1918093\", \"identifiantInterne\": \"2026-01\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Astrid Malavialle\", \"telContact\": \"+33 493060606\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Renvoi au règlement de la consultation\", \"capaciteEcoFin\": \"Renvoi au règlement de la consultation\", \"capaciteTech\": \"Renvoi au règlement de la consultation\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-21T12:00:00\", \"presOffres\": {\"exigee\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Groupement d'intérêt Public Cannes Seniors Le Club\\n15 Avenue du Petit Juas\\n06400 CANNES\\nN° siret : 180 619 223 00019\", \"criteresAttrib\": \"énoncé dans le Rc\"}, \"natureMarche\": {\"intitule\": \"Prestation de service de reprise et de développement d'une application Web de gestion des membres et des activités, spécifique au GIP Cannes Seniors Le Club\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72212000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"La procédure de passation utilisée est la procédure adaptée ouverte, soumise aux dispositions des articles L. 2123-1 et R. 2123-1 1° du Code de la commande publique.\\nLe marché prend la forme d'un accord-cadre avec maximum, exécuté au fur et à mesure de l'émission de bons de commande.\\nLe montant maximum de l'accord-cadre est fixé à 210 000 euros HT pour une durée totale maximale de 36 mois.\\nAucune variante n'est autorisée.\\nL'offre économiquement la plus avantageuse sera appréciée selon les critères suivants :\\nPrix des prestations : 40 % ;\\nValeur technique : 60 %\", \"lieuExecution\": \"FRL03 - Alpes-Maritimes\", \"dureeMois\": \"36\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurHaute\": \"210000\"}}, \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122418",
       "_source_categories": [
-        "CDS"
+        "IA"
       ],
-      "score": 2.5,
-      "category": "IA",
+      "score": 3.0,
+      "category": "Digital",
       "categories": [
-        "IA",
-        "CDS"
+        "Digital",
+        "IA"
       ],
-      "category_color": "#7C3AED",
+      "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 0,
-      "match_pct": 27,
+      "days_left": 34,
+      "match_pct": 70,
       "match_detail": "E-commerce & Digital · REX Sephora — Agent IA multi-agents, compliance-first",
-      "tier": "low",
+      "tier": "high",
       "ao_type": "Dev IA/ML/GenAI",
       "ao_legitimacy": 5,
       "matched_products": [],
@@ -6309,18 +6312,18 @@
       "matched_delivery": [],
       "matched_profils": [],
       "relevance_summary": [
-        "Objet : Réalisation d'un panorama numérique de presse et médias pour le Département de l'Isère",
-        "Acheteur : Département de l'Isère",
+        "Objet : Prestation de service de reprise et de développement d'une application Web de gestion des membres et des activités, spécifique au Gip Cannes Seniors L",
+        "Acheteur : Cannes Seniors Le Club",
         "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
         "Expertises matchées : E-commerce & Digital",
         "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
-        "Zone géographique : Dept. 38",
-        "Date limite de réponse : 2026-12-17"
+        "Zone géographique : Dept. 6",
+        "Date limite de réponse : 2027-01-21"
       ],
-      "geo_label": "Dept. 38",
+      "geo_label": "Dept. 6",
       "deep_analysis": null,
       "breakdown": {
-        "stack_match": 1.4,
+        "stack_match": 3.5,
         "stack_sub": {
           "tech_stack": 1,
           "products": 1,
@@ -6328,7 +6331,7 @@
           "delivery": 1,
           "profils": 1
         },
-        "deadline": 5.0,
+        "deadline": 2.0,
         "budget": 3.0,
         "geo": 2.0
       }
@@ -6402,7 +6405,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 37,
       "match_detail": "Ia · Chatbot · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -6521,7 +6524,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 21,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -6633,7 +6636,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 1,
+      "days_left": 0,
       "match_pct": 30,
       "match_detail": "Régie / AT · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -6751,7 +6754,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 7,
+      "days_left": 6,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -6858,7 +6861,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 12,
+      "days_left": 11,
       "match_pct": 21,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -6964,7 +6967,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 31,
       "match_detail": "Devops · REX Société G��nérale — Microservices + Academy DevOps",
       "tier": "low",
@@ -7082,7 +7085,7 @@
       ],
       "category_color": "#D97706",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 27,
       "match_detail": "Régie / AT",
       "tier": "low",
@@ -7189,7 +7192,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 27,
       "match_detail": "Régie / AT",
       "tier": "low",
@@ -7296,7 +7299,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 22,
+      "days_left": 21,
       "match_pct": 27,
       "match_detail": "MOA / AMOA · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -7336,7 +7339,7 @@
           "delivery": 1,
           "profils": 3
         },
-        "deadline": 3.5,
+        "deadline": 4.0,
         "budget": 3.0,
         "geo": 5.0
       }
@@ -7412,7 +7415,7 @@
       ],
       "category_color": "#6B7280",
       "budget": null,
-      "days_left": 25,
+      "days_left": 24,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -7518,7 +7521,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 28,
+      "days_left": 27,
       "match_pct": 27,
       "match_detail": "E-commerce & Digital",
       "tier": "low",
@@ -7627,7 +7630,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 34,
+      "days_left": 33,
       "match_pct": 40,
       "match_detail": "IAM & Sécurité · Ia · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -7746,7 +7749,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 34,
+      "days_left": 33,
       "match_pct": 40,
       "match_detail": "IAM & Sécurité · Ia · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -7865,7 +7868,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 43,
+      "days_left": 42,
       "match_pct": 60,
       "match_detail": "Pertinence faible",
       "tier": "medium",
@@ -7899,6 +7902,132 @@
         "deadline": 2.0,
         "budget": 3.0,
         "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-121865",
+      "id": "26_121865",
+      "contractfolderid": "92b39634-1939-413c-883f-cbbd2d449f18",
+      "objet": "TMA DIALOG",
+      "filename": "26-121865",
+      "famille": "JOUE",
+      "code_departement": [
+        "31",
+        "92"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés européens",
+      "dateparution": "2026-12-18",
+      "datefindiffusion": "2027-02-01",
+      "datelimitereponse": "2027-02-01T11:00:00+00:00",
+      "nomacheteur": "CNRS Délégation Occitanie Ouest",
+      "titulaire": null,
+      "perimetre": "DIRECTIVE-24",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": "STANDARD",
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "186",
+        "196"
+      ],
+      "dc": [
+        "186",
+        "196"
+      ],
+      "descripteur_libelle": [
+        "Logiciel",
+        "Maintenance"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-121865\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"CNRS Délégation Occitanie Ouest\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-18\", \"DATE_LIMITE_REPONSE\": \"2027-02-01T12:00:00+01:00\", \"DATE_FIN_DIFFUSION\": \"2027-02-01\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"186\", \"LIBELLE\": \"Logiciel\"}, {\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": [\"31\", \"92\"], \"RESUME_OBJET\": \"TMA DIALOG\"}}",
+      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.cnrs.fr/fr\", \"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"CNRS - Délégation Occitanie Ouest\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"16 avenue Edouard Belin BP 24367\", \"cbc:CityName\": \"Toulouse Cedex 4\", \"cbc:PostalZone\": \"31055\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRJ23\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"18008901300676\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 561336000\", \"cbc:ElectronicMail\": \"dr14-sfac.achat_informatique@cnrs.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"https://toulouse.tribunal-administratif.fr/\", \"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"TRIBUNAL ADMINISTRATIF DE TOULOUSE\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"68, rue Raymond IV BP 7007\", \"cbc:CityName\": \"TOULOUSE Cedex 07\", \"cbc:PostalZone\": \"31068\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRJ23\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17310005800010\"}, \"cac:Contact\": {\"cbc:Telephone\": \"05 62 73 57 57\", \"cbc:ElectronicMail\": \"greffe.ta-toulouse@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"00b6d874-8abb-4082-b859-b9b0a5bd04c9\"}, \"cbc:ContractFolderID\": \"92b39634-1939-413c-883f-cbbd2d449f18\", \"cbc:IssueDate\": \"2026-12-17+01:00\", \"cbc:IssueTime\": \"08:15:04.419+01:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": \"FRA\", \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-publics.gouv.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"body-pl-cga\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"education\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0001\"}}}}, \"cac:TenderingTerms\": {\"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:ProcedureRelaunchIndicator\": \"true\"}}}}, \"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": {\"@schemeName\": \"InternalID\", \"#text\": \"26-14-012\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"TMA DIALOG\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"L'accord-cadre mono-attributaire exécuté par bons de commande et marchés subséquents a pour objet la réalisation de prestations de maintenance et d’évolutions du système d’information Dialog, y compris les prestations annexes rendues nécessaires par les évolutions du système.\\nLes prestations attendues au titre de l’accord-cadre et des marchés subséquents sont les suivantes : \\n \\tPrestation 1 : Prise en main de l’application\\n \\tPrestation 2 : Conception et réalisation d’évolutions\\n \\tPrestation 3 : Études et Expertises\\n \\tPrestation 4 : Maintenance corrective et petites évolutions\\n \\tPrestation 5 : Réversibilité et transfert de compétences\\nDans les conditions prévues à l’article R2122-7 du code la commande publique, l’acheteur se réserve la possibilité de passer un marché sans publicité ni mise en concurrence ayant pour objet la réalisation de prestations similaires à celles qui ont été confiées au titulaire du marché objet de la présente procédure.\\nCe nouveau marché devra être conclu dans les trois ans à compter de la notification du contrat initial.\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"Dans les conditions prévues à l’article R2122-7 du code la commande publique, l’acheteur se réserve la possibilité de passer un marché sans publicité ni mise en concurrence ayant pour objet la réalisation de prestations similaires à celles qui ont été confiées au titulaire du marché objet de la présente procédure.\\nCe nouveau marché devra être conclu dans les trois ans à compter de la notification du contrat initial.\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"5000000\"}}}}}, \"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"2000000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72267000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRJ23\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cbc:RecurringProcurementIndicator\": \"true\", \"cbc:MultipleTendersCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"26-14-012\", \"cbc:DocumentTypeCode\": \"sen-info\", \"cbc:DocumentType\": \"restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3121602&orgAcronyme=f2h\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"true\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"Critère n°1 : Valeur technique - 55% Critère n°2 : Mesures et engagements RSE en lien avec l’objet du marché - 10% Critère n°3 : Performance économique de l'offre - 35% Ces critères sont détaillés dans le règlement de la consultation.\"}}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3121602&orgAcronyme=f2h\"}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"6\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Précisions concernant les recours susceptibles d'être introduits à l'encontre de la procédure ou du marché, ainsi que sur les délais d'introduction de ces recours : • Référé précontractuel prévu aux articles L. 551-1 à L. 551-12 du code de justice administrative (CJA), pouvant être introduit depuis le début de la procédure de passation jusqu'à la signature du marché ; • Référé contractuel prévu aux articles L. 551-13 à L. 551-23 du CJA, pouvant être exercé dans les délais prévus à l'article R. 551-7 du CJA ; • Recours de pleine juridiction contestant la validité du marché dans un délai de 2 mois à compter de l'accomplissement des mesures de publicité appropriées au sens de la décision Département de Tarn-et-Garonne (CE, Ass.,4 avril 2014, no358994). Ce recours en contestation de validité peut être assorti d'une demande tendant, sur le fondement de l'article L. 521-1 du code de justice administrative, à la suspension de l'exécution du contrat.\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": {\"@schemeName\": \"organization\", \"#text\": \"ORG-0002\"}}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:ProcedureRelaunchIndicator\": \"false\"}}}}, \"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2027-02-01+01:00\", \"cbc:EndTime\": \"12:00:00+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"1\", \"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": {\"@schemeName\": \"InternalID\", \"#text\": \"26-14-012\"}, \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"TMA DIALOG\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Le Centre National de la Recherche Scientifique (CNRS) souhaite confier à un prestataire la réalisation de prestations de maintenance et d’évolutions du système d’information DIALOG, y compris les prestations annexes rendues nécessaires par les évolutions du système.\\nLes prestations attendues au titre de l’accord-cadre et des marchés subséquents sont les suivantes : \\n \\tPrestation 1 : Prise en main de l’application\\n \\tPrestation 2 : Conception et réalisation d’évolutions\\n \\tPrestation 3 : Études et Expertises\\n \\tPrestation 4 : Maintenance corrective et petites évolutions\\n \\tPrestation 5 : Réversibilité et transfert de compétences\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"5000000\"}}}}}, \"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"2000000\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72267000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRJ23\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:StartDate\": \"2027-04-01+01:00\", \"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"4\"}}, \"cac:ContractExtension\": {\"cbc:OptionsDescription\": {\"@languageID\": \"FRA\", \"#text\": \"L’accord-cadre est conclu pour une durée courant à compter de sa date de notification, pour une durée initiale ferme de 12 (douze) mois.\\nL’accord-cadre est ensuite renouvelable annuellement trois (3) fois par tacite reconduction, pour des périodes d’une (1) année, sans que sa durée totale n’excède quatre (4) ans, dans le respect des dispositions de l’article L. 2125-1 du code de la commande publique. \\nToutefois, avant la fin de la durée de validité de l’accord-cadre, le pouvoir adjudicateur a la possibilité de mettre fin à l’accord-cadre en cours, en notifiant au plus tard un mois avant la date anniversaire de la date de notification de l’accord-cadre, sa décision de non-reconduction au titulaire par tout moyen permettant de donner date certaine à celle-ci. Le titulaire reste cependant engagé jusqu’à la fin de la période en cours d’exécution.\\nLe titulaire ne peut refuser la reconduction. \\nEn cas de non reconduction de l’accord-cadre le titulaire ne pourra pas prétendre à indemnisation.\"}, \"cbc:MaximumNumberNumeric\": \"3\"}}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-121865",
+      "_source_categories": [
+        "CDS"
+      ],
+      "score": 2.5,
+      "category": "Digital",
+      "categories": [
+        "Digital",
+        "CDS"
+      ],
+      "category_color": "#1D4ED8",
+      "budget": null,
+      "days_left": 45,
+      "match_pct": 34,
+      "match_detail": "Forfait · TMA / Maintenance applicative · REX McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
+      "tier": "low",
+      "ao_type": "TMA / Maintenance applicative",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
+          "sector": "Restauration (QSR)",
+          "duration": "7+ ans"
+        },
+        {
+          "label": "Sephora — Agent IA multi-agents, compliance-first",
+          "sector": "Luxe & Retail",
+          "duration": "1+ an"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [
+        "Forfait",
+        "TMA / Maintenance applicative"
+      ],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : TMA DIALOG",
+        "Acheteur : CNRS Délégation Occitanie Ouest",
+        "Type d'AO \"TMA / Maintenance applicative\" : forte légitimité Harington",
+        "Mode de delivery : Forfait, TMA / Maintenance applicative",
+        "REX sectoriel : McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA (Restauration (QSR), 7+ ans)",
+        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
+        "Zone géographique : Île-de-France"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.7,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1.5,
+          "delivery": 4,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 3.0,
+        "geo": 5.0
       }
     },
     {
@@ -7973,7 +8102,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 13,
+      "days_left": 12,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -8079,7 +8208,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -8184,7 +8313,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 21,
       "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -8294,7 +8423,7 @@
       ],
       "category_color": "#6B7280",
       "budget": null,
-      "days_left": 18,
+      "days_left": 17,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -8398,7 +8527,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 21,
+      "days_left": 20,
       "match_pct": 21,
       "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -8511,7 +8640,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 22,
+      "days_left": 21,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -8542,7 +8671,7 @@
           "delivery": 1,
           "profils": 1
         },
-        "deadline": 3.5,
+        "deadline": 4.0,
         "budget": 3.0,
         "geo": 2.0
       }
@@ -8617,7 +8746,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 29,
+      "days_left": 28,
       "match_pct": 20,
       "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -8730,7 +8859,7 @@
       ],
       "category_color": "#6B7280",
       "budget": null,
-      "days_left": 29,
+      "days_left": 28,
       "match_pct": 21,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -8762,6 +8891,117 @@
           "profils": 1
         },
         "deadline": 3.5,
+        "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-122254",
+      "id": "26_122254",
+      "contractfolderid": null,
+      "objet": "Missions d’audit de sécurité des aires de jeux",
+      "filename": "26-122254",
+      "famille": "FNS",
+      "code_departement": [
+        "6"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-17",
+      "datefindiffusion": "2027-01-18",
+      "datelimitereponse": "2027-01-18T14:00:00+00:00",
+      "nomacheteur": "Ville d'Antibes (06)",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "400",
+        "21"
+      ],
+      "dc": [
+        "400",
+        "21"
+      ],
+      "descripteur_libelle": [
+        "Aire de jeux",
+        "Audit"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-122254\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ville d'Antibes (06)\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-17\", \"DATE_LIMITE_REPONSE\": \"2027-01-18T14:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-18\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"400\", \"LIBELLE\": \"Aire de jeux\"}, {\"CODE\": \"21\", \"LIBELLE\": \"Audit\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"06\", \"RESUME_OBJET\": \"Missions d’audit de sécurité des aires de jeux\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Ville d'Antibes (06)\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"21060004500012\", \"ville\": \"Antibes Juan-les-Pins Cedex\", \"cp\": \"06606\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://www.marches-securises.fr\", \"identifiantInterne\": \"27A010\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Direction de la Commande Publique\", \"adresseMailContact\": \"commandepub-passation@ville-antibes.fr\", \"telContact\": \"+33 492905280\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Se référer au règlement de la consultation\", \"capaciteEcoFin\": \"Se référer au règlement de la consultation\", \"capaciteTech\": \"Se référer au règlement de la consultation\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-01-18T14:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"non\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Il s'agit d'un accord cadre à bons de commande passé par un unique pouvoir adjudicateur, à savoir la Ville d'Antibes Juan-les-Pins.\\n\\nValeur maximale de l'accord cadre sur la durée du marché : 120.000 EUR H.T.\\n\\nL'accord-cadre est conclu à compter de sa date de notification jusqu'au 31 décembre 2027. L'accord-cadre peut être reconduit par période successive de 1 an pour une durée maximale de reconduction de 2 ans, sans que ce délai ne puisse excéder le 31 décembre 2029\", \"criteresAttrib\": \"Les critères intervenant pour le jugement des offres sont indiqués ci-dessous et pondérés de la manière suivante : \\n- Valeur technique : 50%\\n- Prix : 45%\\n- Performances en matière de protection de l'environnement : 5%\"}, \"natureMarche\": {\"intitule\": \"Missions d’audit de sécurité des aires de jeux\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"79417000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Examen de sécurité de l'ensemble des aires de jeux d'enfants de la Commune d'Antibes Juan-les-Pins\", \"lieuExecution\": \"Dans les écoles, les centres multi-accueils, les jardins d’enfants, les aires de jeux, les terrains multisports et les parcours santé de la Commune - 06600 ANTIBES\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": \"\"}, \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\", \"autresInformComplementaire\": \"En cas de groupement, la forme juridique imposée après attribution par le pouvoir adjudicateur est un groupement solidaire, suivant les détails indiqués au Règlement de Consultation (RC).\\n\\nCette consultation comporte des conditions d’exécution à caractère environnemental, visées par les articles L. 2112-2 et L. 2112-3 du Code de la Commande Publique.\\n\\nJugement des candidatures: La recevabilité des candidatures sera examinée conformément aux articles R. 2144-1 à R. 2144-7 du Code de la Commande Publique. Elle sera appréciée au regard des capacités professionnelles, techniques et financières des candidats selon les modalités du Règlement de Consultation qui précise le contenu de la candidature. \\n\\nJugement des offres : Les modalités de jugement des offres ainsi que le contenu de l'offre sont indiqué dans le RC. A noter que conformément à l’article R. 2123-5 du Code de la Commande Publique, une phase de négociation est prévue dans les conditions du RC. \\n\\nLes conditions détaillées de remise des plis sont également indiquées dans le RC. Le pouvoir adjudicateur IMPOSE la transmission des documents par voie électronique sur le profil d’acheteur : marches-securises.fr\\n\\nDélai de validité des offres : 90 jours\\n\\nModalités de financement : crédit ouvert au budget\\n\\nInstance chargée des procédures de recours : Tribunal Administratif de Nice, 06600 NICE ; Tel : 04.89.97.86.00\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122254",
+      "_source_categories": [
+        "Cyber"
+      ],
+      "score": 2.0,
+      "category": "Cyber",
+      "categories": [
+        "Cyber"
+      ],
+      "category_color": "#DC2626",
+      "budget": null,
+      "days_left": 31,
+      "match_pct": 27,
+      "match_detail": "IAM & Sécurité",
+      "tier": "low",
+      "ao_type": "Autre",
+      "ao_legitimacy": 1,
+      "matched_products": [],
+      "matched_rex": [],
+      "matched_tech": [],
+      "matched_expertises": [
+        "IAM & Sécurité"
+      ],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Missions d’audit de sécurité des aires de jeux",
+        "Acheteur : Ville d'Antibes (06)",
+        "Type d'AO \"Autre\" : légitimité limitée",
+        "Expertises matchées : IAM & Sécurité",
+        "Zone géographique : Dept. 6",
+        "Date limite de réponse : 2027-01-18",
+        "Descripteurs BOAMP : Aire de jeux, Audit"
+      ],
+      "geo_label": "Dept. 6",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.4,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 3,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
         "budget": 3.0,
         "geo": 2.0
       }
@@ -8836,7 +9076,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 32,
+      "days_left": 31,
       "match_pct": 30,
       "match_detail": "Régie / AT",
       "tier": "low",
@@ -8947,7 +9187,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 33,
+      "days_left": 32,
       "match_pct": 27,
       "match_detail": "Forfait · REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -9060,7 +9300,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 34,
+      "days_left": 33,
       "match_pct": 20,
       "match_detail": "Pertinence faible",
       "tier": "low",
@@ -9166,7 +9406,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 34,
+      "days_left": 33,
       "match_pct": 27,
       "match_detail": "Régie / AT",
       "tier": "low",
@@ -9274,7 +9514,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 35,
+      "days_left": 34,
       "match_pct": 27,
       "match_detail": "E-commerce & Digital · REX McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
       "tier": "low",
@@ -9394,7 +9634,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 36,
+      "days_left": 35,
       "match_pct": 21,
       "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -9507,7 +9747,7 @@
       ],
       "category_color": "#7C3AED",
       "budget": null,
-      "days_left": 39,
+      "days_left": 38,
       "match_pct": 21,
       "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
       "tier": "low",
@@ -9618,7 +9858,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 40,
+      "days_left": 39,
       "match_pct": 31,
       "match_detail": "Vue",
       "tier": "low",
@@ -9728,7 +9968,7 @@
       ],
       "category_color": "#1D4ED8",
       "budget": null,
-      "days_left": 40,
+      "days_left": 39,
       "match_pct": 27,
       "match_detail": "E-commerce & Digital",
       "tier": "low",
@@ -9765,6 +10005,125 @@
         "deadline": 2.0,
         "budget": 3.0,
         "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-122193",
+      "id": "26_122193",
+      "contractfolderid": null,
+      "objet": "Programme d’accompagnement entrepreneurial Incubateur I-Engage – Centre numérique d’innovation sociale de l’université Paris 8",
+      "filename": "26-122193",
+      "famille": "FNS",
+      "code_departement": [
+        "93",
+        "75",
+        "77",
+        "78",
+        "94",
+        "95",
+        "92"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-17",
+      "datefindiffusion": "2027-03-15",
+      "datelimitereponse": "2027-02-01T12:00:00+00:00",
+      "nomacheteur": "Université Paris 8",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "274"
+      ],
+      "dc": [
+        "274"
+      ],
+      "descripteur_libelle": [
+        "Prestations de services"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-122193\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Université Paris 8\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-17\", \"DATE_LIMITE_REPONSE\": \"2027-02-01T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-03-15\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"274\", \"LIBELLE\": \"Prestations de services\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": [\"93\", \"75\", \"77\", \"78\", \"94\", \"95\", \"92\"], \"RESUME_OBJET\": \"Programme d’accompagnement entrepreneurial Incubateur I-Engage – Centre numérique d’innovation sociale de l’université Paris 8\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"UP8\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"19931827000014\", \"ville\": \"SAINT DENIS\", \"cp\": \"93200\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3084529?orgAcronyme=f2h\", \"identifiantInterne\": \"2026AD09\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"TRAORE Djeneba\", \"adresseMailContact\": \"service.marches@univ-paris8.fr\", \"telContact\": \"+33 149406692\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Principaux services effectués précédemment / Tableau des principaux services effectués\", \"capaciteEcoFin\": \"Chiffre d'affaire / Rubrique F1 du DC2\", \"capaciteTech\": \"Moyens humains / Rubrique G du DC2\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2027-02-01T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"natureMarche\": {\"intitule\": \"Programme d’accompagnement entrepreneurial Incubateur I-Engage – Centre numérique d’innovation sociale de l’université Paris 8\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72224000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Le présent marché a pour objet la conception, la préparation, l’animation du programme d’accompagnement entrepreneurial I-Engage, porté par l’Université Paris 8.\\n\\nCe programme s’adresse à des porteurs de projets de l’économie sociale et solidaire (ESS), en phase d’émergence ou de structuration, souhaitant développer une activité à impact social et ou environnemental sur le territoire de la Seine-\", \"lieuExecution\": \"Centre interdisciplinaire des transitions et des innovations écologiques et sociales (CITIES) situé au 14 rue Waldeck Rochet  93300 Aubervilliers\", \"dureeMois\": \"36\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"valeur\": \"20000\"}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"informComplementaire\": {\"non\": \"\", \"autresInformComplementaire\": \"Le contrat est conclu pour une durée de 12 mois à compter de sa notification.\\nIl pourra ensuite être expressément reconduit trois fois un an sous réserve de l’obtention des financements annuels du projet. La reconduction sera formalisée par l’envoi d’un bon de commande au titulaire.  \\nLe budget maximal pour ce marché est de 19 000 € TTC.\\n\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-122193",
+      "_source_categories": [
+        "CDS"
+      ],
+      "score": 2.0,
+      "category": "IA",
+      "categories": [
+        "IA",
+        "CDS"
+      ],
+      "category_color": "#7C3AED",
+      "budget": 20000.0,
+      "days_left": 45,
+      "match_pct": 21,
+      "match_detail": "REX Sephora — Agent IA multi-agents, compliance-first",
+      "tier": "low",
+      "ao_type": "Dev IA/ML/GenAI",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "Sephora — Agent IA multi-agents, compliance-first",
+          "sector": "Luxe & Retail",
+          "duration": "1+ an"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Programme d’accompagnement entrepreneurial Incubateur I-Engage – Centre numérique d’innovation sociale de l’université Paris 8",
+        "Acheteur : Université Paris 8",
+        "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
+        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
+        "Zone géographique : Île-de-France",
+        "Date limite de réponse : 2027-02-01",
+        "Descripteurs BOAMP : Prestations de services"
+      ],
+      "geo_label": "Île-de-France",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.1,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1.5,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 2,
+        "geo": 5.0
       }
     }
   ]
