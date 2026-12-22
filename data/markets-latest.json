@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "total_fetched": 112,
+  "total_fetched": 113,
   "total_scored": 77,
-  "filtered_count": 35,
+  "filtered_count": 36,
   "priority_count": 11,
   "preferences": {
     "genere_le": "2026-10-27",
@@ -6044,122 +6044,6 @@
       }
     },
     {
-      "idweb": "26-123421",
-      "id": "26_123421",
-      "contractfolderid": "c686adf1-92cd-4c9c-83b8-c9c9faaecb4c",
-      "objet": "Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Relance lot 2",
-      "filename": "26-123421",
-      "famille": "JOUE",
-      "code_departement": [
-        "41"
-      ],
-      "code_departement_prestation": null,
-      "famille_libelle": "Marchés européens",
-      "dateparution": "2026-12-22",
-      "datefindiffusion": "2027-01-29",
-      "datelimitereponse": "2027-01-29T11:00:00+00:00",
-      "nomacheteur": "Ville de Blois (41)",
-      "titulaire": null,
-      "perimetre": "DIRECTIVE-24",
-      "type_procedure": "OUVERT",
-      "soustype_procedure": null,
-      "procedure_libelle": "Procédure Ouverte",
-      "procedure_categorise": "OUVERT/",
-      "nature": "APPEL_OFFRE",
-      "sousnature": "STANDARD",
-      "nature_libelle": "Avis de marché",
-      "sousnature_libelle": null,
-      "nature_categorise": "appeloffre/standard",
-      "nature_categorise_libelle": "Avis de marché/",
-      "criteres": [
-        "environnementaux"
-      ],
-      "marche_public_simplifie": null,
-      "marche_public_simplifie_label": null,
-      "etat": "INITIAL",
-      "descripteur_code": [
-        "163"
-      ],
-      "dc": [
-        "163"
-      ],
-      "descripteur_libelle": [
-        "Informatique (prestations de services)"
-      ],
-      "type_marche": [
-        "SERVICES"
-      ],
-      "type_marche_facette": [
-        "Services"
-      ],
-      "type_avis": [
-        "5",
-        "1"
-      ],
-      "annonce_lie": null,
-      "annonces_anterieures": null,
-      "source_schema": "3.2.5",
-      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-123421\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ville de Blois (41)\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-22\", \"DATE_LIMITE_REPONSE\": \"2027-01-29T12:00:00+01:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-29\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"41\", \"RESUME_OBJET\": \"Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Relance lot 2\"}}",
-      "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"efac:Organization\": [{\"efac:Company\": {\"cbc:WebsiteURI\": \"https://www.marches-securises.fr\", \"cbc:EndpointID\": \"https://www.blois.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Ville de Blois (41)\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"9 place Saint Louis\", \"cbc:CityName\": \"Blois\", \"cbc:PostalZone\": \"41000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRB05\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"21410018200010\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 254445050\", \"cbc:Telefax\": \"+33 254742369\", \"cbc:ElectronicMail\": \"marchespublic@blois.fr\"}}}, {\"efac:Company\": {\"cbc:WebsiteURI\": \"https://orleans.tribunal-administratif.fr\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0004\"}, \"cac:PartyName\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Tribunal Administratif d'Orléans\"}}, \"cac:PostalAddress\": {\"cbc:StreetName\": \"28 rue de la Bretonnerie\", \"cbc:CityName\": \"Orléans\", \"cbc:PostalZone\": \"45000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRB06\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}, \"cac:PartyLegalEntity\": {\"cbc:CompanyID\": \"17450005800022\"}, \"cac:Contact\": {\"cbc:Telephone\": \"+33 238775900\", \"cbc:Telefax\": \"+33 238538516\", \"cbc:ElectronicMail\": \"greffe.ta-orleans@juradm.fr\"}}}]}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"d7311c71-18a8-476a-a0f1-1cae6851e719\"}, \"cbc:ContractFolderID\": \"c686adf1-92cd-4c9c-83b8-c9c9faaecb4c\", \"cbc:IssueDate\": \"2026-12-21Z\", \"cbc:IssueTime\": \"11:55:51Z\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"cbc:BuyerProfileURI\": \"https://www.marches-securises.fr\", \"cac:ContractingPartyType\": {\"cbc:PartyTypeCode\": {\"@listName\": \"buyer-legal-type\", \"#text\": \"body-pl\"}}, \"cac:ContractingActivity\": {\"cbc:ActivityTypeCode\": {\"@listName\": \"authority-activity\", \"#text\": \"gen-pub\"}}, \"cac:Party\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}}, \"cac:TenderingTerms\": {\"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Lot 2 – Initialisation, infogérance et maintenance d’un socle mutualisé, création et maintenance de sites web sur celui-ci RELANCE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Modernisation des principaux outils de communication numérique de la Ville de Blois et d'Agglopolys - Lot 2 - Initialisation, infogérance et maintenance d'un socle mutualisé, création et maintenance de sites web sur celui-ci\\nRELANCE\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:Note\": {\"@languageID\": \"FRA\", \"#text\": \"La présente procédure est passée en relance à la consultation initiale déclarée sans suite conformément à l’article R.2185-1 du Code de la Commande Publique. En effet, des erreurs ont été constatées après la mise en concurrence mettant en cause la sécurité juridique de la procédure et du marché qui aurait été conclu. La consultation initiale avait fait l’objet d’un Avis d’Appel Public à la Concurrence publié au BOAMP sous le numéro 26-86690, au JOUE sous le numéro OJ S 174/2026 du 09/09/2026 et sur le profil d’acheteur de la collectivité le 07/09/2026.\\\"\\n\\nType et forme de contrat\\n* Pour la mission 2.1 : Marché ordinaire. _\\n* Pour la mission 2.2 : Accord-cadre avec un maximum de 6 500,00 € HT pour 2027 ; 7 500 € HT pour 2028 ; 7 500 € HT pour 2029 ; 9 500,00 € HT pour 2030. _\\n* Pour la mission 2.3 :  Accord-cadre mono-attributaire donnant lieu à la conclusion de marchés subséquents avec seuil minimum annuel de 60 000,00 € HT pour la VDB et de  60 000,00 € HT pour la CAB. _\\n- Pour la mission 2.4 : Accord-cadre avec minimum annuel de 11 000,00 € HT pour la VDB et de 12 000,00 € HT pour la CAB\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRB05\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"_DEFAULT_VALUE_CHANGE_ME_\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://www.marches-securises\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}, {\"cbc:CompanyLegalFormCode\": {\"@listName\": \"required\", \"#text\": \"false\"}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"true\"}}], \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cac:SubordinateAwardingCriterion\": [{\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"30\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"1 - Prix des prestations.\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"65\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"2 - Valeur technique \\n*2.1 - Méthodologie technique : 52 % _\\n*2.2 - Gestion de projet : 5,5 % _\\n*2.3 - Références : 6,5 % _\\n*2.4 – Suggestions pour améliorer le résultat sur ce lot : 1 %.\"}}, {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:AwardCriterionParameter\": {\"efbc:ParameterCode\": {\"@listName\": \"number-weight\", \"#text\": \"per-exa\"}, \"efbc:ParameterNumeric\": \"5\"}}}}}, \"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"3 – Pertinence de la méthodologie de respect de la clause environnementale.\"}}]}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://www.marches-securises\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderEvaluationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"DAY\", \"#text\": \"180\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Se référer à l'article 9.2 du Règlement de Consultation\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0004\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0004\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"true\", \"cbc:ElectronicPaymentUsageIndicator\": \"true\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2027-01-29+01:00\", \"cbc:EndTime\": \"12:00:00+01:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cbc:MaximumOperatorQuantity\": \"1\"}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Lot 2 – Initialisation, infogérance et maintenance d’un socle mutualisé, création et maintenance de sites web sur celui-ci RELANCE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Lot 2 – Initialisation, infogérance et maintenance d’un socle mutualisé, création et maintenance de sites web sur celui-ci RELANCE.\\nLes prestations sont réparties en plusieurs missions :\\n* Mission 2-1 : Initialisation du socle technique mutualisé\\n* Mission 2-2 : Hébergement et infogérance de l’ensemble, maintenance du socle technique mutualisé\\n* Mission 2-3 : Création de sites web sur le socle technique mutualisé\\n* Mission 2-4 : Maintenance des sites web\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efbc:FrameworkMaximumAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"603000\"}}}}}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CityName\": \"BLOIS\", \"cbc:PostalZone\": \"41000\", \"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FRB05\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DescriptionCode\": {\"@listName\": \"timeperiod\", \"#text\": \"UNKNOWN\"}}, \"cac:ContractExtension\": {\"cbc:OptionsDescription\": {\"@languageID\": \"FRA\", \"#text\": \"Durées des missions : \\n* Pour la mission 2.1 : 3 mois à compter de la notification du contrat _ \\n* Pour la mission 2.2 : 12 mois à compter de la mise en ordre de marche du socle technique mutualisé - reconduit 3 fois maximum par période d’un an - durée totale du marché : 4 ans _\\n* Mission 2.3 : à compter de sa date de notification jusqu’au 31 décembre 2027 inclus - reconduit 3 fois maximum par période d’un an - durée totale du marché : 4 ans - La durée d’exécution des marchés subséquents est de 18 mois. _\\n* Pour la Mission 2.4 : 12 mois à compter de la livraison du premier site web à maintenir - reconduit 3 fois maximum par période d’un an - durée totale du marché : 4 ans\"}, \"cbc:MaximumNumberNumeric\": \"3\"}}}}}}",
-      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123421",
-      "_source_categories": [
-        "CDS"
-      ],
-      "score": 3.0,
-      "category": "IA",
-      "categories": [
-        "IA",
-        "CDS"
-      ],
-      "category_color": "#7C3AED",
-      "budget": null,
-      "days_left": 38,
-      "match_pct": 70,
-      "match_detail": "E-commerce & Digital · Modernisation & Legacy · REX Sephora — Agent IA multi-agents, compliance-first",
-      "tier": "high",
-      "ao_type": "Migration legacy",
-      "ao_legitimacy": 5,
-      "matched_products": [],
-      "matched_rex": [
-        {
-          "label": "Sephora — Agent IA multi-agents, compliance-first",
-          "sector": "Luxe & Retail",
-          "duration": "1+ an"
-        }
-      ],
-      "matched_tech": [],
-      "matched_expertises": [
-        "E-commerce & Digital",
-        "Modernisation & Legacy"
-      ],
-      "matched_delivery": [],
-      "matched_profils": [],
-      "relevance_summary": [
-        "Objet : Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Relance lot 2",
-        "Acheteur : Ville de Blois (41)",
-        "Type d'AO \"Migration legacy\" : forte légitimité Harington",
-        "Expertises matchées : E-commerce & Digital, Modernisation & Legacy",
-        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
-        "Zone géographique : Dept. 41",
-        "Date limite de réponse : 2027-01-29"
-      ],
-      "geo_label": "Dept. 41",
-      "deep_analysis": null,
-      "breakdown": {
-        "stack_match": 3.5,
-        "stack_sub": {
-          "tech_stack": 1,
-          "products": 1,
-          "expertises": 3.5,
-          "delivery": 1,
-          "profils": 1
-        },
-        "deadline": 2.0,
-        "budget": 3.0,
-        "geo": 2.0
-      }
-    },
-    {
       "idweb": "26-122872",
       "id": "26_122872",
       "contractfolderid": "29a7df5a-ae4c-4ef8-bb2d-bd527a2a492f",
@@ -8793,6 +8677,122 @@
           "profils": 1
         },
         "deadline": 4.0,
+        "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-123874",
+      "id": "26_123874",
+      "contractfolderid": null,
+      "objet": "Commissariat artistique, production, régie et médiation autour d'une exposition immersive au sein de l'ancien Conservatoire d'Abbeville et d'un parcours d'arts urbains dans la ville.",
+      "filename": "26-123874",
+      "famille": "FNS",
+      "code_departement": [
+        "80"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-22",
+      "datefindiffusion": "2027-01-13",
+      "datelimitereponse": "2027-01-13T17:00:00+00:00",
+      "nomacheteur": "Ville d'Abbeville",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "445"
+      ],
+      "dc": [
+        "445"
+      ],
+      "descripteur_libelle": [
+        "Evénementiel"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-123874\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Ville d'Abbeville\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-22\", \"DATE_LIMITE_REPONSE\": \"2027-01-13T17:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-01-13\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"445\", \"LIBELLE\": \"Evénementiel\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"80\", \"RESUME_OBJET\": \"Commissariat artistique, production, régie et médiation autour d'une exposition immersive au sein de l'ancien Conservatoire d'Abbeville et d'un parcours d'arts urbains dans la ville.\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Commune d'Abbeville\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"21800001600012\", \"ville\": \"ABBEVILLE Cedex\", \"cp\": \"80101\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://demat.centraledesmarches.com\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Service des marchés publics\", \"adresseMailContact\": \"mp@abbeville.fr\", \"telContact\": \"+33 322254347\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Se référer au règlement de consultation\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2027-01-13T17:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}}, \"natureMarche\": {\"intitule\": \"Commissariat artistique, production, régie et médiation autour d'une exposition immersive au sein de l'ancien Conservatoire d'Abbeville et d'un parcours d'arts urbains dans la ville\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"92312000\"}}, \"natureMarche\": {\"services\": \"\"}, \"lieuExecution\": \"Abbeville\", \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"oui\": {\"visiteDetail\": \"les entreprises ayant retiré un dossier sont invitées á prendre rendez-vous en appelant au 03.22.20.26.80 ; Mme Aude VAQUETTE - Directrice des Scènes d'Abbeville, ou par courriel á l'adresse suivante : aude.vaquette@abbeville.fr, pour la visite des lieux.\"}}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-123874",
+      "_source_categories": [
+        "CDS"
+      ],
+      "score": 2.0,
+      "category": "IA",
+      "categories": [
+        "IA",
+        "CDS"
+      ],
+      "category_color": "#7C3AED",
+      "budget": null,
+      "days_left": 22,
+      "match_pct": 27,
+      "match_detail": "Régie / AT · REX Sephora — Agent IA multi-agents, compliance-first",
+      "tier": "low",
+      "ao_type": "Dev IA/ML/GenAI",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "Sephora — Agent IA multi-agents, compliance-first",
+          "sector": "Luxe & Retail",
+          "duration": "1+ an"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [],
+      "matched_delivery": [
+        "Régie / AT"
+      ],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Commissariat artistique, production, régie et médiation autour d'une exposition immersive au sein de l'ancien Conservatoire d'Abbeville et d'un parcou",
+        "Acheteur : Ville d'Abbeville",
+        "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
+        "Mode de delivery : Régie / AT",
+        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
+        "Zone géographique : Dept. 80",
+        "Date limite de réponse : 2027-01-13"
+      ],
+      "geo_label": "Dept. 80",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.4,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 1,
+          "delivery": 3,
+          "profils": 1
+        },
+        "deadline": 3.5,
         "budget": 3.0,
         "geo": 2.0
       }
