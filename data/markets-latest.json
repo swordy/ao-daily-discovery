@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "total_fetched": 116,
-  "total_scored": 80,
+  "total_fetched": 117,
+  "total_scored": 81,
   "filtered_count": 36,
   "priority_count": 10,
   "preferences": {
@@ -10157,6 +10157,136 @@
         "deadline": 2.0,
         "budget": 3.0,
         "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-124448",
+      "id": "26_124448",
+      "contractfolderid": null,
+      "objet": "Maintenance des systèmes de sécurité incendie et moyens de lutte contre l’incendie",
+      "filename": "26-124448",
+      "famille": "FNS",
+      "code_departement": [
+        "14",
+        "18",
+        "27",
+        "36",
+        "45",
+        "50",
+        "60",
+        "76",
+        "80"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-23",
+      "datefindiffusion": "2027-02-16",
+      "datelimitereponse": "2027-02-15T12:00:00+00:00",
+      "nomacheteur": "URSSAF NORMANDIE",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "sociaux",
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "90",
+        "196",
+        "332"
+      ],
+      "dc": [
+        "90",
+        "196",
+        "332"
+      ],
+      "descripteur_libelle": [
+        "Détection incendie",
+        "Maintenance",
+        "Sécurité incendie"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-124448\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"URSSAF NORMANDIE\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-23\", \"DATE_LIMITE_REPONSE\": \"2027-02-15T12:00:00.000\", \"DATE_FIN_DIFFUSION\": \"2027-02-16\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"90\", \"LIBELLE\": \"Détection incendie\"}, {\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}, {\"CODE\": \"332\", \"LIBELLE\": \"Sécurité incendie\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": [\"14\", \"18\", \"27\", \"36\", \"45\", \"50\", \"60\", \"76\", \"80\"], \"RESUME_OBJET\": \"Maintenance des systèmes de sécurité incendie et moyens de lutte contre l’incendie\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Urssaf Normandie\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"90209799700016\", \"ville\": \"ROUEN\", \"cp\": \"76100\", \"grpCommandes\": {\"oui\": {\"grpCoordonnateur\": \"Urssaf Normandie\"}}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://www.marches-publics.gouv.fr/entreprise\", \"identifiantInterne\": \"Urssaf Normandie\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Pôle Achats Marchés\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"une lettre de candidature mentionnant si le candidat se présente seul ou en groupement et qui précisera si ce groupement est conjoint ou solidaire. Dans ce dernier cas, la lettre fera apparaître les membres du groupement et sera signée par l’ensemble des membres ou par le mandataire s’il justifie des habilitations nécessaires pour représenter ces membres ;\\nune déclaration sur l’honneur dûment datée et signée par la personne habilitée à l’engager, pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L2141-1 et suivants, et L2141-7 et suivants du code la commande publique ;\\nune déclaration indiquant que le candidat est en règle au regard des articles L. 5212-1 à L. 5212-11 du code du travail concernant l’emploi des travailleurs handicapés.\\nNB :\\tLes imprimés DC1 et DC2 du ministère de l’Economie et des Finances peuvent être utilisés et sont téléchargeables à l’adresse Internet suivante : \\nhttp://www.economie.gouv.fr/daj/formulaires-marches-publics\\nSi le candidat est en redressement judiciaire, le candidat produit la copie du ou des jugements prononcés à cet effet.\\nSociété nouvellement créée : les entreprises nouvellement créées peuvent produire une copie certifiée du récépissé de dépôt des statuts transmis par le centre de formalités des entreprises. Les entreprises peuvent présenter tout élément factuel et probant permettant d’apprécier leurs capacités financières, techniques et professionnelles.\", \"capaciteEcoFin\": \"Une déclaration concernant le chiffre d'affaires global du candidat et, le cas échéant, le chiffre d'affaires du domaine d'activité faisant l'objet du marché public, portant au maximum sur les trois derniers exercices disponibles en fonction de la date de création de l'entreprise ou du début d'activité de l'opérateur économique, dans la mesure où les informations sur ces chiffres d'affaires sont disponibles.\\nDes déclarations appropriées de banques ou, le cas échéant, preuve d'une assurance des risques professionnels pertinents.\", \"capaciteTech\": \"une déclaration indiquant les effectifs moyens annuels du candidat et l’importance du personnel d’encadrement pour chacune des trois dernières années.\\nune présentation d’une liste des principaux services effectués au cours des trois dernières années, indiquant le montant, la date et le destinataire public ou privé ;\\nles certificats établis par des services chargés du contrôle de la qualité et habilités à attester la conformité des services par des références à certaines spécifications techniques (ex : certification APSAD).\\nUne description de l'outillage, du matériel et de l'équipement technique dont le candidat disposera pour la réalisation du marché public.\\nL’Urssaf Normandie acceptera toutefois d’autres preuves de mesures équivalentes de garantie de la qualité produites par les candidats, si ceux-ci n’ont pas accès à ces certificats ou n’ont aucune possibilité de les obtenir dans les délais fixés.\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2027-02-15T12:00:00.000\", \"presOffres\": {\"exigee\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@xsi:type\": \"xs:string\"}}, \"variantes\": {\"non\": {\"@xsi:type\": \"xs:string\"}}, \"categorieAcheteur\": \"Protection sociale\", \"criteresAttrib\": \"Critères énoncés dans le règlement de la consultation\"}, \"natureMarche\": {\"intitule\": \"maintenances des systèmes de sécurité incendie et moyens de lutte contre l’incendie\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"50413200\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Achat de prestations relatives aux maintenances des systèmes de sécurité incendie et moyens de lutte contre l’incendie pour le compte des organismes de sécurité sociale suivants, réunis en groupement de commande : URSSAF Normandie (sites de Rouen, Evreux, Le Havre, Saint Lo, Caen et Alençon), URSSAF de Picardie (sites d’Amiens, Beauvais et Saint Quentin), URSSAF Centre Val de Loire (sites de Chartres, Olivet, Châteauroux et Bourges).\", \"lieuExecution\": \"Adresse des organismes membres du groupement de commande\", \"dureeMois\": \"36\", \"tranches\": {\"non\": {\"@xsi:type\": \"xs:string\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"oui\": {\"@xsi:type\": \"xs:string\"}}}, \"lots\": {\"lot\": [{\"description\": \"Maintenance des systèmes de sécurité incendie et moyens de lutte contre l’incendie pour l’URSSAF Normandie\", \"codeCPV\": {\"objetPrincipal\": \"\"}, \"lieuExecutionLivraison\": \"Adresse des sites de l'Urssaf Normandie\"}, {\"description\": \"– Maintenance des systèmes de sécurité incendie et moyens de lutte contre l’incendie pour l’URSSAF Picardie\", \"codeCPV\": {\"objetPrincipal\": \"\"}, \"lieuExecutionLivraison\": \"Adresse des sites de l'Urssaf Picardie\"}, {\"description\": \"Maintenance des systèmes de sécurité incendie et moyens de lutte contre l’incendie pour l’URSSAF Centre - Val de Loire\", \"codeCPV\": {\"objetPrincipal\": \"\"}, \"lieuExecutionLivraison\": \"Adresse des site de l'Urssaf Centre - Val de Loire\"}]}, \"informComplementaire\": {\"oui\": {\"visiteDetail\": \"Afin d’affiner le contenu de son offre et d’estimer au mieux la consistance des prestations, chaque candidat devra prendre rendez-vous auprès des contacts renseignés à l'article 6.2 du règlement de la consultation.\"}, \"autresInformComplementaire\": \"Les candidats peuvent faire parvenir, dans un délai au moins égal à 6 jours avant la date limite de réception des offres, leurs questions sur le profil d’acheteur PLACE à l’adresse indiquée à l’article 1.4 du règlement de la consultation. Pour tout renseignement complémentaire, se référer au DCE (dossier de consultation des entreprises) disponible sur le profil acheteur PLACE.\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-124448",
+      "_source_categories": [
+        "Cyber"
+      ],
+      "score": 2.0,
+      "category": "IA",
+      "categories": [
+        "IA",
+        "Cyber"
+      ],
+      "category_color": "#7C3AED",
+      "budget": null,
+      "days_left": 54,
+      "match_pct": 27,
+      "match_detail": "E-commerce & Digital · REX Sephora — Agent IA multi-agents, compliance-first",
+      "tier": "low",
+      "ao_type": "Dev IA/ML/GenAI",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "Sephora — Agent IA multi-agents, compliance-first",
+          "sector": "Luxe & Retail",
+          "duration": "1+ an"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [
+        "E-commerce & Digital"
+      ],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : Maintenance des systèmes de sécurité incendie et moyens de lutte contre l’incendie",
+        "Acheteur : URSSAF NORMANDIE",
+        "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
+        "Expertises matchées : E-commerce & Digital",
+        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
+        "Zone géographique : National",
+        "Date limite de réponse : 2027-02-15"
+      ],
+      "geo_label": "National",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 1.4,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 3,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 1.0,
+        "budget": 3.0,
+        "geo": 3.5
       }
     },
     {
