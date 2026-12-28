@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "total_fetched": 123,
-  "total_scored": 82,
+  "total_fetched": 124,
+  "total_scored": 83,
   "filtered_count": 41,
   "priority_count": 11,
   "preferences": {
@@ -6413,6 +6413,146 @@
         },
         "deadline": 3.5,
         "budget": 3.0,
+        "geo": 2.0
+      }
+    },
+    {
+      "idweb": "26-125108",
+      "id": "26_125108",
+      "contractfolderid": null,
+      "objet": "DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3",
+      "filename": "26-125108",
+      "famille": "FNS",
+      "code_departement": [
+        "13"
+      ],
+      "code_departement_prestation": null,
+      "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+      "dateparution": "2026-12-28",
+      "datefindiffusion": "2027-02-01",
+      "datelimitereponse": "2027-02-01T09:00:00+00:00",
+      "nomacheteur": "SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13)",
+      "titulaire": null,
+      "perimetre": "FNSimple",
+      "type_procedure": "OUVERT",
+      "soustype_procedure": null,
+      "procedure_libelle": "Procédure Ouverte",
+      "procedure_categorise": "OUVERT/",
+      "nature": "APPEL_OFFRE",
+      "sousnature": null,
+      "nature_libelle": "Avis de marché",
+      "sousnature_libelle": null,
+      "nature_categorise": "appeloffre/standard",
+      "nature_categorise_libelle": "Avis de marché/",
+      "criteres": [
+        "environnementaux"
+      ],
+      "marche_public_simplifie": null,
+      "marche_public_simplifie_label": null,
+      "etat": "INITIAL",
+      "descripteur_code": [
+        "186",
+        "163",
+        "91",
+        "331"
+      ],
+      "dc": [
+        "186",
+        "163",
+        "91",
+        "331"
+      ],
+      "descripteur_libelle": [
+        "Logiciel",
+        "Informatique (prestations de services)",
+        "Digue",
+        "Surveillance"
+      ],
+      "type_marche": [
+        "SERVICES"
+      ],
+      "type_marche_facette": [
+        "Services"
+      ],
+      "type_avis": [
+        "5",
+        "1"
+      ],
+      "annonce_lie": null,
+      "annonces_anterieures": null,
+      "source_schema": "3.2.5",
+      "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-125108\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13)\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-12-28\", \"DATE_LIMITE_REPONSE\": \"2027-02-01T09:00:00\", \"DATE_FIN_DIFFUSION\": \"2027-02-01\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"186\", \"LIBELLE\": \"Logiciel\"}, {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}, {\"CODE\": \"91\", \"LIBELLE\": \"Digue\"}, {\"CODE\": \"331\", \"LIBELLE\": \"Surveillance\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"13\", \"RESUME_OBJET\": \"DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3\"}}",
+      "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13)\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"25130204800052\", \"ville\": \"Arles\", \"cp\": \"13200\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlProfilAch\": \"https://www.marches-securises.fr\", \"identifiantInterne\": \"2026-32\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Sophie DUPON\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Lettre de candidature (DC1)\\n- En cas de groupement habilitation du mandataire par ses cotraitants.\\n- Le pouvoir de la personne habilitée à engager la société (statuts, inscription au registre des métiers ou équivalent, et, le cas échéant, pouvoirs internes signés, …) ;\\n-  Déclaration sur l'honneur pour justifier que le soumissionnaire n'entre dans aucun des cas d'interdiction de soumissionner prévus aux articles L2141-1 à L2141-5 et L2141-7 à L2141-10 du code de la commande publique. (Case à cocher à l'article F1 du DC1).\\n- Attestation pour justifier que le soumissionnaire est en règle au regard des articles L5212-1 à L5212-11 du code du travail concernant l’emploi des travailleurs handicapés. (Attestation de vigilance URSSAF ou autres).\\n-  Copie du ou des jugements prononcés, si le candidat est en redressement judiciaire.\\n- DC2\", \"capaciteEcoFin\": \"Déclaration concernant le chiffre d'affaires global et le chiffre d'affaires concernant les prestations objet du présent du marché, réalisées au cours des trois derniers exercices disponibles.\\nEn lieu et place des formulaires DC1 et DC2 précités, vous avez la possibilité de présenter votre candidature sous forme d’un document unique de marché européen (DUME), rédigé obligatoirement en français est téléchargeable à l’adresse suivante : http://www.economie.gouv.fr/daj/commande-publique.\", \"capaciteTech\": \"Moyens humains et matériels\\nListes de prestations comparables ou similaires\\nTitre étude et professionnel des responsables de prestations\\nCertificats et qualifications professionnelles de l'opérateur à réaliser la prestation pour laquelle il se porte candidat\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2027-02-01T09:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"criteresAttrib\": \"Critère prix 40% et critère technique et environnemental 60%\"}, \"natureMarche\": {\"intitule\": \"DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUE V3\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72200000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Le SIRS Digues V3 doit en priorité permettre au SYMADREM de :\\n• Gérer et surveiller ses systèmes d’endiguement (fluvial, maritime) : inventaire des ouvrages, désordres, réseaux et ouvrages hydrauliques, prestations ;\\n• Conduire les visites (VTA, surveillance) et produire les documents réglementaires (registre, rapports de VTA et de surveillance) ;\\n• Saisir et consulter les données sur le terrain, y compris hors ligne, à partir d’un outil mobile (tablette, téléphone etc.) ;\\n• Mettre en place un outil SIG offrant des fonctionnalités de filtrage des données selon différents critères et permettant leur restitution sous forme de cartes/rapports adaptés à l’analyse et à l’aide à la décision.\\n• Gérer les périodes de crue avec un mode dédié, le SIRS restant l’outil central en toute circonstance ;\\n• Organiser les droits par système d’endiguement (supra-admin, administrateurs par base) et disposer d’une base de test isolée de la production ;\\n• Migrer sans perte les données de la V2, photos comprises ;\\n• Disposer d’un outil pérenne, sécurisé (NIS2) et maintenable, garantissant la continuité du service public.\\n\", \"lieuExecution\": \"PERIMETRE DU SYMADREM\", \"dureeMois\": \"16\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"valeur\": \"150000\"}, \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\", \"autresInformComplementaire\": \"Le plan de financement est  95% FEDER et 5% Autofinancement\"}}}}",
+      "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-125108",
+      "_source_categories": [
+        "Digital"
+      ],
+      "score": 3.0,
+      "category": "IA",
+      "categories": [
+        "IA",
+        "Digital",
+        "Impact"
+      ],
+      "category_color": "#7C3AED",
+      "budget": 150000.0,
+      "days_left": 35,
+      "match_pct": 70,
+      "match_detail": "E-commerce & Digital · REX B&B Hotels — Plateforme Web & Mobile AI-native, 4.2M€",
+      "tier": "high",
+      "ao_type": "Dev IA/ML/GenAI",
+      "ao_legitimacy": 5,
+      "matched_products": [],
+      "matched_rex": [
+        {
+          "label": "B&B Hotels — Plateforme Web & Mobile AI-native, 4.2M€",
+          "sector": "Hôtellerie",
+          "duration": "2+ ans"
+        },
+        {
+          "label": "Sephora — Agent IA multi-agents, compliance-first",
+          "sector": "Luxe & Retail",
+          "duration": "1+ an"
+        },
+        {
+          "label": "Pandat Finance — OmniA Stack documentaire IA",
+          "sector": "Services financiers",
+          "duration": "3+ ans"
+        },
+        {
+          "label": "McDonald's France — TMA 75 apps, 7 ans, 98.5% SLA",
+          "sector": "Restauration (QSR)",
+          "duration": "7+ ans"
+        }
+      ],
+      "matched_tech": [],
+      "matched_expertises": [
+        "E-commerce & Digital"
+      ],
+      "matched_delivery": [],
+      "matched_profils": [],
+      "relevance_summary": [
+        "Objet : DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3",
+        "Acheteur : SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13)",
+        "Type d'AO \"Dev IA/ML/GenAI\" : forte légitimité Harington",
+        "Expertises matchées : E-commerce & Digital",
+        "REX sectoriel : B&B Hotels — Plateforme Web & Mobile AI-native, 4.2M€ (Hôtellerie, 2+ ans)",
+        "REX sectoriel : Sephora — Agent IA multi-agents, compliance-first (Luxe & Retail, 1+ an)",
+        "Zone géographique : Dept. 13"
+      ],
+      "geo_label": "Dept. 13",
+      "deep_analysis": null,
+      "breakdown": {
+        "stack_match": 3.5,
+        "stack_sub": {
+          "tech_stack": 1,
+          "products": 1,
+          "expertises": 3,
+          "delivery": 1,
+          "profils": 1
+        },
+        "deadline": 2.0,
+        "budget": 4,
         "geo": 2.0
       }
     },
